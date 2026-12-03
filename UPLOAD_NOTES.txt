@@ -1,0 +1,79 @@
+UPLOAD NOTES - swim-water-safety, 1 December 2026
+==================================================
+Surf Life Saving Australia, National Coastal Safety Report 2026
+(published 13 November 2026, covering 2025/26).
+
+These files were built from the repository zip you supplied, so they already
+contain everything currently live. Upload all ten; nothing else changes.
+
+WHAT CHANGED (9 files + 1 restored)
+-----------------------------------
+  advanced_water_safety_year910_data_pack.html / .pdf
+      New Activity E, "Two Datasets, One State". The Victorian coastal
+      drowning series 2016-17 to 2025-26, plus six questions. The pivot:
+      Activity A records 54 Victorian drowning deaths in 2023-24; the new
+      table records 27 for the same year. Both are correct, because Life
+      Saving Victoria counts every location and SLSA counts coastal and ocean
+      only. Explaining that is the task. Pack grows 12 -> 15 pages.
+
+  swim_safety_teacher_workbook.html / .pdf
+      Lesson 2 only. The prior-knowledge probe now carries national
+      comparison data to reveal after the show of hands: 45% of Australian
+      adults are confident they can identify a rip current, 16% actually
+      could when tested against photographs; only 51% always swim between
+      the flags. The explicit teaching phase now names the float
+      misconception - 91% recall raising an arm, 88% staying calm, only 67%
+      floating, and all three help.
+      No time added. Lesson 2 already ran a full 50 minutes, so both went
+      into existing phases as teacher-facing reveals.
+
+  water_safety_unit_overview.html / .pdf
+      Activity E surfaced on the Year 9-10 Lesson 1 row.
+
+  water_safety_resource_directory.html / .pdf
+      The report described on the SLSA entry, with the coastal-only caveat.
+
+  DATA_PROVENANCE.md
+      New section 2c, NCSR-01 to NCSR-17, with four cautions.
+
+  WaterSafety.zip
+      RESTORED. index.html links to this file and it is not in the
+      repository, so the "download the whole suite" link is currently
+      broken. This rebuild contains the 53 pages, 43 PDFs, 2 slide decks
+      and 3 Word documents - web infrastructure (sitemap.xml, _headers,
+      robots.txt, .nojekyll, the Google verification page) deliberately
+      left out, since teachers downloading the suite have no use for it.
+      Worth confirming the live link is actually broken before assuming it.
+
+NOT CHANGED
+-----------
+sitemap.xml, _headers, robots.txt, .nojekyll - untouched. No new pages were
+added, only new content inside existing pages, so the sitemap needs nothing.
+Leave those alone; they took two revisions to get Google to accept.
+
+The 39 other PDFs - untouched, copied straight from your repository zip.
+
+ONE COSMETIC NOTE
+-----------------
+swim_safety_teacher_workbook.pdf renders in Source Sans 3, the typeface its
+own stylesheet asks for. The published October PDFs fell back to Liberation
+Sans because the machine that built them did not have that font. Nothing is
+broken either way and no content moved; the document is simply now in the
+face it was designed in. Page count 45 -> 44 is the same cause, not lost
+content - the identical HTML rebuilt here gives 43 pages before my additions.
+
+TWO CAUTIONS NOW CARRIED IN THE FILES
+-------------------------------------
+* SLSA's Victorian figure (17 coastal deaths, 2025/26) and the Life Saving
+  Victoria spine (52 all-location deaths) are not interchangeable, and one is
+  not a clean subtraction from the other - different publishers, different
+  case definitions. Section 2c says so; Activity E teaches it.
+* 81% of Australia's rip-related beach drowning occurred in NSW and
+  Queensland. The behavioural findings transfer to Victorian students; the
+  death-toll share does not. Lesson 2 carries that caveat in the teacher
+  notes - do not strip it when editing.
+
+CHECK AFTER DEPLOY
+------------------
+Open advanced_water_safety_year910_data_pack.html and scroll to the end.
+Activity E should be the last activity, with a ten-row Victorian table.

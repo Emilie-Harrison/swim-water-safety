@@ -2,8 +2,8 @@
 
 **Purpose.** Every published statistic in the Swim & Water Safety Teaching Hub, where it came from, and exactly which files carry it. Written so the annual data refresh is a checklist rather than a re-audit.
 
-**Last verified:** October 2026 (national figures from NDR 2026; Victorian interim figures from AIPA 2026–27)
-**Current data year:** Victoria — LSV Victorian Drowning Report 2024–25 (full year) plus LSV Aquatic Injury Prevention Agenda 2026–27 (interim, year-to-date) · National — RLSSA National Drowning Report 2026 (2025/26)
+**Last verified:** December 2026 (coastal figures from SLSA NCSR 2026; national figures from NDR 2026; Victorian interim figures from AIPA 2026–27)
+**Current data year:** Victoria — LSV Victorian Drowning Report 2024–25 (full year) plus LSV Aquatic Injury Prevention Agenda 2026–27 (interim, year-to-date) · National — RLSSA National Drowning Report 2026 (2025/26) · Coastal — SLSA National Coastal Safety Report 2026 (2025/26)
 
 ---
 
@@ -93,6 +93,67 @@ LSV publishes an interim agenda between annual drowning reports. It sets prevent
 > **AIPA-08 reframes the multicultural over-representation content.** Before this research the suite implicitly treated over-representation as a knowledge gap in the affected communities. A symbol that 86% of a surveyed group reads as meaning the opposite of its intent is a design failure. Where the suite discusses over-representation, it should carry the structural framing, not a deficit one.
 
 > **The AIPA is interim, superseded annually.** When the LSV Victorian Drowning Report 2025–26 is published, re-check every AIPA figure against it and migrate the Victorian spine per section 1. The AIPA’s own year-to-date numbers become obsolete at that point.
+
+
+---
+
+## 2c. Coastal figures — National Coastal Safety Report 2026
+
+SLSA published the NCSR 2026 on **13 November 2026**, covering 2025/26. It counts
+**coastal and ocean locations only** — it is not a Victorian all-location source and
+must never be set beside the LSV total without saying so.
+
+| ID | Figure | Current value | Source | Files |
+|---|---|---|---|---|
+| NCSR-01 | National coastal drowning | **151** deaths, **17%** above the ten-year average | NCSR 2026, p.ii, 2 | 2 |
+| NCSR-02 | Total coastal deaths | **259**, of which 151 (58%) were drowning | NCSR 2026, p.2 | 1 |
+| NCSR-03 | Distance from a service | **65%** of coastal drowning deaths occurred more than 1 km from a Surf Life Saving service | NCSR 2026, p.ii | 1 |
+| NCSR-04 | National location split | Beach **44%**, offshore **22%**, rock/cliff **12%** | NCSR 2026, p.ii | 1 |
+| NCSR-05 | National activity split | Swimming/wading **26%**, boating/PWC **20%**, snorkelling **13%**, rock fishing **8%** | NCSR 2026, p.ii | 1 |
+| NCSR-06 | By state, 2025/26 | NSW 60, QLD 32, WA 21, **VIC 17**, SA 10, TAS 7, NT 3, Torres Strait 1 (sum 151). Every jurisdiction rose against its own ten-year average **except Victoria** | NCSR 2026, p.ii | 1 |
+| NCSR-07 | Victorian coastal series | 2016/17–2025/26: 13, 19, 22, 13, 23, 12, 19, **27**, 20, **17**; ten-year average **19**. Rates per 100,000: 0.21, 0.30, 0.34, 0.20, 0.35, 0.18, 0.28, 0.39, 0.29, **0.24**; average **0.29** | NCSR 2026, Fig. 83, p.98 | 1 |
+| NCSR-08 | Victorian coastal demographics | **86%** male; **41%** aged 20–44; **12%** aged 60–64 | NCSR 2026, p.98 | 1 |
+| NCSR-09 | Victorian coastal locations | Beach **54%**, rock/cliff **15%**, bay **11%** | NCSR 2026, p.98 | 1 |
+| NCSR-10 | Victorian coastal activities | Since 2016/17: swimming/wading **36%** (n=67), boating/PWC **12%** (n=23), snorkelling **12%** (n=22) | NCSR 2026, Fig. 84, p.98 | 1 |
+| NCSR-11 | Rip-related drowning | **33** deaths = **47%** of the beach drowning burden; **81%** occurred in NSW and QLD | NCSR 2026, p.6, 34 | 1 |
+| NCSR-12 | Rip identification gap | **45%** of Australian adults are confident they can identify a rip current; tested against photographs, **16%** could | NCSR 2026, p.34–35 | 1 |
+| NCSR-13 | Rip exposure and escape | **4.2 million** adults (about 1 in 5) have been caught in a rip unintentionally; **69%** self-rescued, **27%** needed assistance | NCSR 2026, p.34 | 1 |
+| NCSR-14 | Rip response recall | Raise an arm **91%**, stay calm **88%**, float **67%** — all three help | NCSR 2026, p.34 | 1 |
+| NCSR-15 | Flag compliance | Only **51%** of swimmers always swim between the red and yellow flags; **70%** always avoid alcohol or drugs before entering the water | NCSR 2026, p.29 | 1 |
+| NCSR-16 | Trusted authority | Lifesaving personnel **44%**, Bureau of Meteorology **9%**, internet/Google **8%**; **21%** have experienced difficulty in the water | NCSR 2026, p.29 | reference |
+| NCSR-17 | Victorian coastal capability | 4.1M Victorian coastal visitors, about 98M visits; 644 rescues; 299,667 preventative actions; 7,868 proficient members | NCSR 2026, p.96 | reference |
+
+> **NCSR-01 and NAT-04 are the same 151 from two publishers.** RLSSA reports coastal
+> drowning as 151, up **16%** on a ten-year average of 130. SLSA reports the same 151
+> as **17%** above its ten-year average. The counts agree; the baselines differ
+> slightly. Quote one publisher's pair, never one publisher's count against the
+> other's percentage. Note also the denominators differ: RLSSA's 48% is 151 of 313
+> *national drowning deaths*; SLSA's 58% is 151 of 259 *coastal deaths*.
+
+> **NCSR-07 is the figure most likely to be misused.** Victoria's 17 coastal deaths in
+> 2025/26 and the LSV spine's 52 all-location Victorian deaths measure different
+> things. Coastal is broadly a subset of all-location, but the two publishers use
+> different case definitions and inclusion rules, so one is **not** a clean
+> subtraction from the other. Activity E of
+> `advanced_water_safety_year910_data_pack.html` teaches this distinction
+> deliberately — keep it. It cross-checks reasonably against VIC-14, where the
+> national report puts Victoria's ocean–harbour share at 28% of 53 deaths.
+
+> **NCSR-11 does not transfer to Victoria.** 81% of rip-related beach drowning
+> occurred in NSW and Queensland. The behavioural findings (NCSR-12 to NCSR-15) are
+> national survey results and apply to Victorian students; the rip *mortality* share
+> describes a risk profile Victoria does not have. Victorian coastal drowning is
+> concentrated in swimming and wading (NCSR-10). Lesson 2 of
+> `swim_safety_teacher_workbook.html` carries this caveat in the teacher notes —
+> do not strip it when editing.
+
+> **The 2025/26 proportions are provisional.** The report states that "many cases
+> remain open and under coronial investigation, such that these proportions are
+> likely to be underestimates." Carry that qualifier wherever the 2025/26 shares are
+> quoted. Question E.5 of the data pack makes it a student task.
+
+> **Next edition.** The NCSR is published annually in October. Expect the 2027
+> edition around October 2027; re-check NCSR-01 to NCSR-17 against it.
 
 
 ## 3. Figures removed — do not reinstate
