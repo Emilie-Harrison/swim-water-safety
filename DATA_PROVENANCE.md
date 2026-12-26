@@ -238,7 +238,22 @@ One further correction, made in September 2026: a Year 9–10 extension task ask
 
 > The Year 9–10 community project guide now carries the 22%-unknown caveat inside its research scaffold (step 4). Update it with VIC-11.
 
-> **The PowerPoint decks are covered from October 2026.** Both decks were found still carrying Victorian Curriculum **v1.0** codes (`VCHPE…`), the banned "worst in over a decade" claim, a non-fatal figure of +60% against the correct +37%, the patrolled-sites framing, and a 1-in-5 / 20% figure for the 15–24 share against the correct 1-in-8 / 13%. They had been missed by every earlier pass because the audit script only reads `*.html` for claim patterns and `*.pdf` for stale figures. **When figures change, check `*.pptx` too** — unzip and grep `ppt/slides/slide*.xml`. The two deck PDFs are exports of these decks and inherit whatever the decks carry.
+> **The PowerPoint decks are covered from October 2026.** Both decks were found still carrying Victorian Curriculum **v1.0** codes (`VCHPE…`), the banned "worst in over a decade" claim, a non-fatal figure of +60% against the correct +37%, the patrolled-sites framing, and a 1-in-5 / 20% figure for the 15–24 share against the correct 1-in-8 / 13%. They had been missed by every earlier pass because the audit script only reads `*.html` for claim patterns and `*.pdf` for stale figures. **When figures change, check `*.pptx` too** — unzip and grep `ppt/slides/slide*.xml`.
+
+**The deck PDFs do not share their decks' filenames.** This is a trap, and it cost
+a second pass on 26 December 2026. The exports are:
+
+| deck | its PDF export |
+|---|---|
+| `Swim-Water-Safety_Years_9-10.pptx` | `Advanced_Water_Safety_Year_9-10_HPE.pdf` |
+| `Swim_Water_Safety_Years_7-8.pptx` | `Swim_Water_Safety_Year_7_8_HPE.pdf` |
+
+Any "which PDFs are stale?" check that pairs a PDF with an HTML file of the same
+stem will skip both of these, because neither has an HTML source. **Re-export both
+by hand whenever a deck changes**, with
+`soffice --headless --convert-to pdf`, which is what produced the originals
+(LibreOffice 24.2, 1440x810pt) — then confirm the page count still equals the
+slide count. They inherit whatever the decks carry.
 
 > **The decks were missed again in the December 2026 figure sweep** and were brought
 > to LSV 2025–26 in a separate pass on 26 December. The sweep that moved 52 files
