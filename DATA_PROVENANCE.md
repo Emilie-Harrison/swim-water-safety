@@ -2,8 +2,8 @@
 
 **Purpose.** Every published statistic in the Swim & Water Safety Teaching Hub, where it came from, and exactly which files carry it. Written so the annual data refresh is a checklist rather than a re-audit.
 
-**Last verified:** December 2026 (coastal figures from SLSA NCSR 2026; national figures from NDR 2026; Victorian interim figures from AIPA 2026–27)
-**Current data year:** Victoria — LSV Victorian Drowning Report 2024–25 (full year) plus LSV Aquatic Injury Prevention Agenda 2026–27 (interim, year-to-date) · National — RLSSA National Drowning Report 2026 (2025/26) · Coastal — SLSA National Coastal Safety Report 2026 (2025/26)
+**Last verified:** December 2026 (Victorian spine migrated to the LSV *Victorian Drowning Report 2025–26*, released November 2026; coastal figures from SLSA NCSR 2026; national figures from RLSSA NDR 2026)
+**Current data year:** Victoria — LSV Victorian Drowning Report 2025–26 (full year) · National — RLSSA National Drowning Report 2026 (2025/26) · Coastal — SLSA National Coastal Safety Report 2026 (2025/26)
 
 ---
 
@@ -29,16 +29,67 @@ These change every year. This is the core update list.
 
 | ID | Figure | Current value | Source | Files | 
 |---|---|---|---|---|
-| VIC-01 | Victorian fatal drownings | **52** | LSV 2024–25, p.8 | 21 — `advanced_water_safety_year910_extension.html`<br>`advanced_water_safety_year910_quiz_bank.html`<br>`advanced_water_safety_year910_scaffolded.html`<br>`advanced_water_safety_year910_teacher.html`<br>`advanced_water_safety_year910_workbook.html`<br>`copyright_licensing.html`<br>`index.html`<br>`swim_safety_lesson_outline_year7.html`<br>`swim_safety_student_workbook.html`<br>`swim_safety_student_workbook_PRINT.html`<br>`swim_safety_teacher_workbook.html`<br>`swim_safety_workbook_extension.html`<br>`swim_safety_workbook_simplified.html`<br>`water_safety_debate_framework.html`<br>`water_safety_glossary.html`<br>`water_safety_interactive_quiz.html`<br>`water_safety_parent_info_multilingual.html`<br>`water_safety_parent_info_sheet.html`<br>`water_safety_quiz_question_bank.html`<br>`water_safety_resource_directory.html`<br>`water_safety_revision_guide.html` |
-| VIC-02 | Victorian fatal drowning rate | **0.75 per 100,000** | LSV 2024–25, p.8 | 8 — `advanced_water_safety_year910_data_pack.html`<br>`advanced_water_safety_year910_extension.html`<br>`advanced_water_safety_year910_quiz_bank.html`<br>`advanced_water_safety_year910_scaffolded.html`<br>`advanced_water_safety_year910_teacher.html`<br>`swim_safety_workbook_extension.html`<br>`water_safety_glossary.html`<br>`water_safety_interactive_quiz.html` |
-| VIC-03 | Ten-year average (fatal) | **48** | LSV 2024–25, p.6 | 10 — `advanced_water_safety_year910_scaffolded.html`<br>`advanced_water_safety_year910_workbook.html`<br>`index.html`<br>`swim_safety_teacher_workbook.html`<br>`swim_safety_workbook_extension.html`<br>`water_safety_debate_framework.html`<br>`water_safety_parent_info_multilingual.html`<br>`water_safety_parent_info_sheet.html`<br>`water_safety_quiz_question_bank.html`<br>`water_safety_resource_directory.html` |
-| VIC-04 | Variance on ten-year average | **+9%** | LSV 2024–25, p.6 | 11 — `advanced_water_safety_year910_scaffolded.html`<br>`advanced_water_safety_year910_workbook.html`<br>`index.html`<br>`swim_safety_student_workbook_PRINT.html`<br>`swim_safety_teacher_workbook.html`<br>`swim_safety_workbook_extension.html`<br>`water_safety_debate_framework.html`<br>`water_safety_parent_info_multilingual.html`<br>`water_safety_parent_info_sheet.html`<br>`water_safety_quiz_question_bank.html`<br>`water_safety_resource_directory.html` |
-| VIC-05 | Male / female split | **38 / 14 (73% male)** | LSV 2024–25, p.8 | 11 — `advanced_water_safety_year910_extension.html`<br>`advanced_water_safety_year910_quiz_bank.html`<br>`advanced_water_safety_year910_scaffolded.html`<br>`advanced_water_safety_year910_teacher.html`<br>`swim_safety_student_workbook.html`<br>`swim_safety_student_workbook_PRINT.html`<br>`swim_safety_teacher_workbook.html`<br>`swim_safety_workbook_extension.html`<br>`water_safety_debate_framework.html`<br>`water_safety_glossary.html`<br>`water_safety_interactive_quiz.html` |
-| VIC-06 | Aged 15–24 | **7 deaths (~1 in 8); rate +21%** | LSV 2024–25, p.16 | 9 — `swim_safety_lesson_outline_year7.html`<br>`swim_safety_student_workbook.html`<br>`swim_safety_student_workbook_PRINT.html`<br>`swim_safety_teacher_workbook.html`<br>`water_safety_parent_info_multilingual.html`<br>`water_safety_parent_info_sheet.html`<br>`water_safety_quiz_question_bank.html`<br>`water_safety_resource_directory.html`<br>`water_safety_revision_guide.html` |
-| VIC-07 | Non-fatal drownings | **123 (+37%)** | LSV 2024–25, p.10 | 1 — `index.html` |
-| VIC-08 | Public pool deaths | **0 — first since 2019–20** | LSV 2024–25, p.7 | 19 — `advanced_water_safety_year910_guest_speaker.html`<br>`advanced_water_safety_year910_quiz_bank.html`<br>`advanced_water_safety_year910_scaffolded.html`<br>`advanced_water_safety_year910_teacher.html`<br>`advanced_water_safety_year910_workbook.html`<br>`index.html`<br>`swim_safety_lesson_outline_year7.html`<br>`swim_safety_student_workbook.html`<br>`swim_safety_student_workbook_PRINT.html`<br>`swim_safety_teacher_workbook.html`<br>`swim_safety_workbook_extension.html`<br>`swim_safety_workbook_simplified.html`<br>`water_safety_cultural_considerations.html`<br>`water_safety_glossary.html`<br>`water_safety_interactive_quiz.html`<br>`water_safety_parent_info_multilingual.html`<br>`water_safety_parent_info_sheet.html`<br>`water_safety_quiz_question_bank.html`<br>`water_safety_revision_guide.html` |
-| VIC-09 | Home environment share | **25%** | LSV 2024–25, p.8 | 9 — `advanced_water_safety_year910_scaffolded.html`<br>`advanced_water_safety_year910_workbook.html`<br>`index.html`<br>`swim_safety_student_workbook.html`<br>`swim_safety_student_workbook_PRINT.html`<br>`swim_safety_workbook_extension.html`<br>`water_safety_glossary.html`<br>`water_safety_quiz_question_bank.html`<br>`water_safety_revision_guide.html` |
-| VIC-10 | Location split | **Coastal 38% / Inland 29% / Home 25%** | LSV 2024–25, p.8 | 3 — `swim_safety_teacher_workbook.html`<br>`swim_safety_workbook_extension.html`<br>`water_safety_revision_guide.html` |
+| VIC-01 | Victorian fatal drownings | **52** (2025–26), +7% on the ten-year average of 49 | LSV 2025–26, p.8 | 21 — `advanced_water_safety_year910_extension.html`<br>`advanced_water_safety_year910_quiz_bank.html`<br>`advanced_water_safety_year910_scaffolded.html`<br>`advanced_water_safety_year910_teacher.html`<br>`advanced_water_safety_year910_workbook.html`<br>`copyright_licensing.html`<br>`index.html`<br>`swim_safety_lesson_outline_year7.html`<br>`swim_safety_student_workbook.html`<br>`swim_safety_student_workbook_PRINT.html`<br>`swim_safety_teacher_workbook.html`<br>`swim_safety_workbook_extension.html`<br>`swim_safety_workbook_simplified.html`<br>`water_safety_debate_framework.html`<br>`water_safety_glossary.html`<br>`water_safety_interactive_quiz.html`<br>`water_safety_parent_info_multilingual.html`<br>`water_safety_parent_info_sheet.html`<br>`water_safety_quiz_question_bank.html`<br>`water_safety_resource_directory.html`<br>`water_safety_revision_guide.html` |
+| VIC-02 | Victorian fatal drowning rate | **0.74 per 100,000** | LSV 2025–26, p.8 | 8 — `advanced_water_safety_year910_data_pack.html`<br>`advanced_water_safety_year910_extension.html`<br>`advanced_water_safety_year910_quiz_bank.html`<br>`advanced_water_safety_year910_scaffolded.html`<br>`advanced_water_safety_year910_teacher.html`<br>`swim_safety_workbook_extension.html`<br>`water_safety_glossary.html`<br>`water_safety_interactive_quiz.html` |
+| VIC-03 | Ten-year average (fatal) | **49** (1 Jul 2015 – 30 Jun 2025) | LSV 2025–26, p.6 | 10 — `advanced_water_safety_year910_scaffolded.html`<br>`advanced_water_safety_year910_workbook.html`<br>`index.html`<br>`swim_safety_teacher_workbook.html`<br>`swim_safety_workbook_extension.html`<br>`water_safety_debate_framework.html`<br>`water_safety_parent_info_multilingual.html`<br>`water_safety_parent_info_sheet.html`<br>`water_safety_quiz_question_bank.html`<br>`water_safety_resource_directory.html` |
+| VIC-04 | Variance on ten-year average | **+7%** (rate +0.1%) | LSV 2025–26, p.6 | 11 — `advanced_water_safety_year910_scaffolded.html`<br>`advanced_water_safety_year910_workbook.html`<br>`index.html`<br>`swim_safety_student_workbook_PRINT.html`<br>`swim_safety_teacher_workbook.html`<br>`swim_safety_workbook_extension.html`<br>`water_safety_debate_framework.html`<br>`water_safety_parent_info_multilingual.html`<br>`water_safety_parent_info_sheet.html`<br>`water_safety_quiz_question_bank.html`<br>`water_safety_resource_directory.html` |
+| VIC-05 | Male / female split | **43 / 9 (83% male)**; male deaths +20% on the decade average, female −29% | LSV 2025–26, p.8 | 11 — `advanced_water_safety_year910_extension.html`<br>`advanced_water_safety_year910_quiz_bank.html`<br>`advanced_water_safety_year910_scaffolded.html`<br>`advanced_water_safety_year910_teacher.html`<br>`swim_safety_student_workbook.html`<br>`swim_safety_student_workbook_PRINT.html`<br>`swim_safety_teacher_workbook.html`<br>`swim_safety_workbook_extension.html`<br>`water_safety_debate_framework.html`<br>`water_safety_glossary.html`<br>`water_safety_interactive_quiz.html` |
+| VIC-06 | Aged 15–24 | **fewer than 5 deaths; rate 0.44, −36%** on the decade average | LSV 2025–26, p.16 | 9 — `swim_safety_lesson_outline_year7.html`<br>`swim_safety_student_workbook.html`<br>`swim_safety_student_workbook_PRINT.html`<br>`swim_safety_teacher_workbook.html`<br>`water_safety_parent_info_multilingual.html`<br>`water_safety_parent_info_sheet.html`<br>`water_safety_quiz_question_bank.html`<br>`water_safety_resource_directory.html`<br>`water_safety_revision_guide.html` |
+| VIC-07 | Non-fatal drownings (ambulance) | **116 (+18%** on the decade average of 98); rate 1.64, −6% | LSV 2025–26, p.10 | 1 — `index.html` |
+| VIC-08 | Aquatic facility deaths | **fewer than 5 — an increase recorded** against a decade average of 1. **The "zero public pool deaths" claim is retired: see section 3.** | LSV 2025–26, p.7 | 19 — `advanced_water_safety_year910_guest_speaker.html`<br>`advanced_water_safety_year910_quiz_bank.html`<br>`advanced_water_safety_year910_scaffolded.html`<br>`advanced_water_safety_year910_teacher.html`<br>`advanced_water_safety_year910_workbook.html`<br>`index.html`<br>`swim_safety_lesson_outline_year7.html`<br>`swim_safety_student_workbook.html`<br>`swim_safety_student_workbook_PRINT.html`<br>`swim_safety_teacher_workbook.html`<br>`swim_safety_workbook_extension.html`<br>`swim_safety_workbook_simplified.html`<br>`water_safety_cultural_considerations.html`<br>`water_safety_glossary.html`<br>`water_safety_interactive_quiz.html`<br>`water_safety_parent_info_multilingual.html`<br>`water_safety_parent_info_sheet.html`<br>`water_safety_quiz_question_bank.html`<br>`water_safety_revision_guide.html` |
+| VIC-09 | Home environment share | **18 deaths in home and other settings (35%)**; water bodies around the home +46% on the decade average of 12 | LSV 2025–26, p.7, 8 | 9 — `advanced_water_safety_year910_scaffolded.html`<br>`advanced_water_safety_year910_workbook.html`<br>`index.html`<br>`swim_safety_student_workbook.html`<br>`swim_safety_student_workbook_PRINT.html`<br>`swim_safety_workbook_extension.html`<br>`water_safety_glossary.html`<br>`water_safety_quiz_question_bank.html`<br>`water_safety_revision_guide.html` |
+| VIC-10 | Location split | **Inland 34% (18) / Coastal 31% (16) / Home 31% / Other 4%** — inland now leads; coastal fell 18% on the decade average | LSV 2025–26, p.7, 8 | 3 — `swim_safety_teacher_workbook.html`<br>`swim_safety_workbook_extension.html`<br>`water_safety_revision_guide.html` |
+
+---
+
+## 1b. New in the 2025–26 report — figures the suite did not previously carry
+
+These are not corrections. They are findings that did not exist in the 2024–25 edition
+and that change where the suite should point a student's attention.
+
+| ID | Figure | Value | Source |
+|---|---|---|---|
+| VIC-15 | Aged 65+ | **18 deaths — the highest of any age group**; rate 1.50, +26% on the decade average. Men 65+ recorded 2.72 per 100,000, **47% above** their decade average | LSV 2025–26, p.19 |
+| VIC-16 | Aged 5–14 | Rate **0.60, +153%** — nearly tripled, and 92% above the decade average by count. The highest for this group since the COVID-19 pandemic, and the largest increase of any age group | LSV 2025–26, p.6, 15 |
+| VIC-17 | Aged 0–14 | **6 deaths**, rate 0.49, +12%. For every fatal drowning in this group there were **11 non-fatal** incidents each year since 2021–22 | LSV 2025–26, p.15 |
+| VIC-18 | Seasons | Summer **19 (37%)**, with 47% of those in February — the highest February on record. Spring **14 (27%)**, the most in **22 years**. Autumn 25%, winter 11% | LSV 2025–26, p.5, 8 |
+| VIC-19 | Private and home pools | **10 deaths** against a decade average of 5.5 — almost double, and the highest in over 20 years. Home pools and spas **+82%**, including retirement villages | LSV 2025–26, p.9, 22 |
+| VIC-20 | Rock platforms | **Zero deaths — the first time in over a decade** | LSV 2025–26, p.22 |
+| VIC-21 | Alcohol and other drugs | **16 incidents**, +16% on the decade average of 14. Since 2016–17, present in **31%** of fatal drownings among people aged 15+: 42% inland, 25% home, 19% coastal | LSV 2025–26, p.7, 28 |
+| VIC-22 | Lifejackets | **42% (23)** of boating and rock-fishing drowning fatalities since 2016–17 recorded no, incorrect or ill-fitting lifejacket use | LSV 2025–26, p.28, 33 |
+| VIC-23 | Drowning close to home | **35%** drowned within their own residential postcode, 10% below the decade average | LSV 2025–26, p.9, 22 |
+| VIC-24 | Regional vs metropolitan | Regional residents were **1.5 times** more likely to drown than metropolitan residents over the decade | LSV 2025–26, p.9, 23 |
+| VIC-25 | Aboriginal and Torres Strait Islander peoples | **1%** of Victorian fatal drowning since 2000–01 (12 deaths); rate 1.02 per 100,000 against 0.56 — **1.95 times** that of people not so identifying (2014–15 to 2023–24) | LSV 2025–26, p.21 |
+| VIC-26 | Inland waterways | Rivers, creeks and streams **12 deaths**, +25% on the decade average. Roughly one third of all Victorian drowning occurs in inland waterways | LSV 2025–26, p.22; Annual Report 2026, p.28 |
+| VIC-27 | Cost | **$305.24 million** direct cost to society of lives lost in 2025–26 | LSV 2025–26, p.8 |
+| VIC-28 | LSV preventive effort | **644 rescues**, 1,543 first aids, 44,828 members, 250,000+ patrol hours, **9,420** Victorian Water Safety Certificates attained | LSV 2025–26, p.34 |
+
+> **VIC-16 is the finding most relevant to Year 7–8.** The 5–14 cohort covers the younger
+> half of a Year 7–8 class. It recorded the largest increase of any age group, having
+> previously been one of the lowest-risk. It is also a small-N group, so the same
+> volatility caveat that applies to VIC-06 applies here — state the increase, state the
+> base, and do not project a trend from one year.
+
+> **Four internal inconsistencies in the source.** Record them; do not quietly pick one.
+> (1) Lifejackets: p.9 states 69% of boating and rock-fishing fatalities recorded no or
+> unsuitable lifejacket use, while p.28 and p.33 both state 42% (n=23). The suite uses
+> **42%**, the figure stated twice and with a count attached.
+> (2) Alcohol: the CEO's foreword states 34% of this year's fatal drowning involved
+> alcohol or illegal drugs, while the overview table records 16 incidents (31% of 52).
+> The suite uses **16 incidents** and the decade figure of 31%.
+> (3) Home settings: the places table records 18 for water bodies around the home, while
+> the pie splits home 31% and other 4% of 52. The CEO states 18 for home **and other**
+> combined, which reconciles to 52; the suite uses that framing.
+> (4) Victoria's count differs by publisher: LSV records 52 at 0.74 for 2025–26, RLSSA
+> records 53 at 0.75 for the same year (VIC-14). Different methods, not a conflict —
+> but never mix one publisher's count with another's rate.
+
+> **Every 2025–26 proportion is provisional.** The report states that at compilation all
+> suspected unintentional drowning cases for 2025–26 remained open on the National
+> Coronial Information System. Country of birth was unknown for **66%** of 2025–26 cases
+> against 17% for the preceding decade, so VIC-11's count of 17 for this year is a
+> severe lower bound and should not be compared with prior years without that caveat.
+
 
 ---
 
@@ -57,10 +108,10 @@ Updated October 2026 to the National Drowning Report 2026 (covering 1 July 2025 
 | NAT-07 | Young people aged 15–24 | **34 deaths** (11% of cases); rate 0.97 per 100,000, down 5% on the ten-year average of 1.02 | RLSSA NDR 2026, p.16 | reference |
 | NAT-08 | Older adults | 65+ account for **30%** of deaths; the 65–74 cohort has the highest rate of any group at **2.33 per 100,000**, 54% above its ten-year average | RLSSA NDR 2026, p.4–6 | reference |
 | NAT-09 | National summer toll | **81 deaths** (1 Dec 2025 – 28 Feb 2026), down 22% on the previous summer; 91% male; 57% aged over 55 | RLSSA NDR 2026, p.105 | reference |
-| GLOB-01 | Global drowning deaths | **~300,000** a year; **92%** in low- and middle-income countries; global rate 3.8 per 100,000, down 38% since 2000 | WHO drowning fact sheet (Dec 2024) | 9 |
-| VIC-11 | Multicultural communities, Victoria | **185 deaths since 2015–16 = 37%** of all drowning deaths; country of birth unknown in 22% of cases; 12 deaths in 2024–25 | LSV 2024–25, p.20 | 16 |
-| VIC-12 | Fishing-related deaths, multicultural | **58%** since 2015–16 | LSV 2024–25, p.20 | 4 |
-| VIC-13 | Male / female rate | **1.11** vs **0.40** per 100,000 | LSV 2024–25, p.6 | 2 |
+| GLOB-01 | Global drowning deaths | **~300,000** a year; **92%** in low- and middle-income countries; global rate 3.8 per 100,000, down 38% since 2000 | WHO drowning fact sheet, **1 May 2026 edition** | 9 |
+| VIC-11 | Multicultural communities, Victoria | **189 deaths since 2016–17 = 39%** of all drowning deaths (24% unknown); **17 deaths in 2025–26**. Country of birth was unknown for **66%** of 2025–26 cases | LSV 2025–26, p.20, 21 | 16 |
+| VIC-12 | Fishing-related deaths, multicultural | **60%** of all fishing-related drowning fatalities since 2016–17 | LSV 2025–26, p.20 | 4 |
+| VIC-13 | Male / female rate | **1.23** vs **0.25** per 100,000 | LSV 2025–26, p.6 | 2 |
 | VIC-14 | Victoria cross-check (national source) | **53 deaths** in 2025/26 at **0.75 per 100,000** — no change against Victoria’s own ten-year average of 0.75; 83% male; ocean–harbour 28%, rivers–creeks 23%, pools 21% | RLSSA NDR 2026, p.88 | 2 |
 
 > **Caution when quoting VIC-11.** Country of birth was unknown in 22% of cases over the decade, and in 75% of 2024–25 cases specifically. The 37% is a lower bound, not a point estimate. Always state the limitation — it is stronger teaching material than the number alone.
@@ -92,7 +143,13 @@ LSV publishes an interim agenda between annual drowning reports. It sets prevent
 
 > **AIPA-08 reframes the multicultural over-representation content.** Before this research the suite implicitly treated over-representation as a knowledge gap in the affected communities. A symbol that 86% of a surveyed group reads as meaning the opposite of its intent is a design failure. Where the suite discusses over-representation, it should carry the structural framing, not a deficit one.
 
-> **The AIPA is interim, superseded annually.** When the LSV Victorian Drowning Report 2025–26 is published, re-check every AIPA figure against it and migrate the Victorian spine per section 1. The AIPA’s own year-to-date numbers become obsolete at that point.
+> **SUPERSEDED, December 2026.** The LSV *Victorian Drowning Report 2025–26* is now published and
+> the Victorian spine has migrated to it (section 1). **AIPA-01 and AIPA-02 are obsolete**: the
+> year-to-date count of 35 deaths (1 Jul 2025 – 28 Feb 2026) is superseded by the full-year figure
+> of 52, and the summer count of 18 by the reported summer total of 19. Do not quote either again.
+> AIPA-03 to AIPA-07 are five-year averages and prevention priorities rather than year-to-date
+> counts, so they stand until the next agenda. AIPA-08, AIPA-09 and AIPA-10 cite independent
+> research and remain valid regardless of the reporting year.
 
 
 ---
@@ -166,6 +223,8 @@ must never be set beside the LSV total without saying so.
 | "~40% of deaths were CALD — highest ever recorded" | Contradicts LSV, which reports 37% since 2015–16; the "highest ever recorded" claim was unsupported | VIC-11 |
 | WHO "90%" and "320,000" | WHO's current fact sheet states 92% and around 300,000 | GLOB-01 |
 | "32% born overseas, from 53% of cases" | Correct for NDR 2025 but superseded | NAT-03 |
+| **"Zero drowning deaths in public pools — the first time since 2019–20"** | **Correct for 2024–25 but now false.** The 2025–26 report records aquatic-facility deaths against a decade average of 1. The claim appeared in 19 files and was taught as a notable fact; it must not be reinstated when a future year happens to record zero again, because a single-year zero in a small category is not a trend | VIC-08 |
+| "15–24-year-olds are over-represented (+21%)" | Correct for 2024–25; in 2025–26 the same cohort fell **36% below** the decade average on fewer than five deaths. Single-year rates for this cohort swing wildly | VIC-06, taught as volatility |
 
 One further correction, made in September 2026: a Year 9–10 extension task asked students to calculate how many Victorian lives "would be SAVED if Victoria's rate dropped to match the national average". Victoria's rate is *below* the national rate, so the task was logically incoherent. It now asks students to compute the expected deaths at the national rate, compare with the 52 actually recorded, and interpret the direction of the difference.
 
@@ -181,30 +240,144 @@ One further correction, made in September 2026: a Year 9–10 extension task ask
 
 > **The PowerPoint decks are covered from October 2026.** Both decks were found still carrying Victorian Curriculum **v1.0** codes (`VCHPE…`), the banned "worst in over a decade" claim, a non-fatal figure of +60% against the correct +37%, the patrolled-sites framing, and a 1-in-5 / 20% figure for the 15–24 share against the correct 1-in-8 / 13%. They had been missed by every earlier pass because the audit script only reads `*.html` for claim patterns and `*.pdf` for stale figures. **When figures change, check `*.pptx` too** — unzip and grep `ppt/slides/slide*.xml`. The two deck PDFs are exports of these decks and inherit whatever the decks carry.
 
+> **The decks were missed again in the December 2026 figure sweep** and were brought
+> to LSV 2025–26 in a separate pass on 26 December. The sweep that moved 52 files
+> did not touch them, for the same reason as before: the audit script globs `*.html`
+> and `*.pdf`. Until the script reads `*.pptx`, **the decks must be done by hand and
+> ticked off explicitly.** Three faults found in them that no figure sweep would have
+> caught, because they were not stale figures but broken reasoning:
+> - Year 9–10 slide 8 hard-coded `52 ÷ 6,900,000`, the very base section 4 exists to
+>   stop, and then asked students what would happen "if Victoria matched the 0.8
+>   high-income benchmark" — Victoria is *below* 0.8, so the task was incoherent in
+>   the same way as the extension task fixed in September. It now asks for expected
+>   deaths at the national rate (1.13 × 70 = 79) against the 52 recorded.
+> - Year 9–10 slide 8 still carried the retired "60% jump in non-fatal incidents".
+> - Year 7–8 slide 5 showed a headline "46" over the text "Of 52 — 38 male, 14
+>   female", which agrees with neither 38 nor 73%. It had been wrong since before the
+>   figures went stale.
+>
+> **Check the arithmetic on a slide, not just its vintage.** A deck is the easiest
+> place for an incoherent task to survive, because it is read aloud and never
+> recalculated.
+
 ## 4. Annual update procedure
 
+Written as a checklist because it is run once a year by someone who has not
+thought about it for twelve months. Steps 3, 6, 7 and 8 exist because the
+December 2026 migration failed at each of them first.
+
+### Before you start
+
 1. **Get the report.** lsv.com.au/what-we-do/research-advocacy
-2. **Pull the headline numbers** from the Overview (p.6–7) and Fatal drowning (p.8) pages: total deaths, rate, ten-year average, variance, male/female split, location split, non-fatal total.
-3. **Recalculate the derived figures.** These are not in the report — they are computed in the teaching content:
-   - Rate working: `deaths ÷ 69` (Victoria ≈ 6.9M, i.e. 69 units of 100,000)
-   - Male percentage: `males ÷ total × 100`
-   - 15–24 share expressed as "about 1 in N"
-4. **Update in this order:** HTML → regenerate PDFs → update PPTX → re-export deck PDFs → rebuild `WaterSafety.zip`.
-5. **Update the citation** in the footer block of every page (search `Data sources cited in this resource`) and on the licence slide of both decks.
-6. **Update the What's New card** on `index.html` and the footer date on `water_safety_resource_directory.html`.
-7. **Re-run the audit** (section 5).
+2. **Read the source for its own inconsistencies before quoting any of it.**
+   A published report can disagree with itself. The 2025–26 edition states the
+   lifejacket figure as 69% on p.9 and 42% on p.28 and p.33; the alcohol share as
+   34% in the foreword and 16 incidents in the overview table. Where that happens,
+   pick the figure stated more than once or carrying a count, record **both** in
+   section 1b, and say which the suite uses. Never quietly choose one.
+
+### Pulling the numbers
+
+3. **Pull the headline figures** from Overview (p.6–7) and Fatal drowning (p.8):
+   total deaths, rate, ten-year average, variance, male/female split, location
+   split, non-fatal total.
+4. **Re-derive the population base from the report, do not carry it forward.**
+   This step used to read `deaths ÷ 69 (Victoria ≈ 6.9M)`. That base went stale,
+   and because the instruction hard-coded it, the suite spent a year teaching
+   students to compute 0.75 while LSV published 0.74. Compute it fresh each year:
+
+       population units = total deaths ÷ published rate
+
+   For 2025–26: 52 ÷ 0.74 = 70.3, so 70 units of 100,000, i.e. 7.0 million.
+   If your worked examples do not reproduce the published rate to two decimals,
+   the base is wrong — fix the base, not the rate.
+5. **Recalculate every derived figure.** Male percentage, cohort shares, the
+   expected-deaths comparison against the national rate. See *Where the
+   arithmetic lives* below.
+
+### Applying them
+
+6. **Move the year label with the figure, in the same edit.**
+   The suite dates its claims — "In 2024–25, 52 people drowned…" — so a figure
+   swap that leaves the label behind produces a sentence that is wrong in a way
+   that reads as right. A global find-and-replace on numbers **will** create
+   these. After any bulk pass, search for a stale year label sitting within ~120
+   characters of a new figure and fix every hit before going further.
+7. **Update the citation footer everywhere, not just where figures changed.**
+   Every page carries a shared `Data sources cited in this resource` block naming
+   the LSV edition. In December 2026 that was **53 instances across 51 files**.
+   A page whose figures now come from the new edition while its footer cites the
+   old one is a provenance failure, which is the specific thing this document
+   exists to prevent. Also update the licence slide of both decks.
+8. **Add a What's New card; never edit an existing one.**
+   This step used to read "update the What's New card", and in December 2026 a
+   bulk pass duly rewrote the *September* entry, leaving 2025–26 figures under the
+   heading "Statistics Updated to LSV 2024–25 Report". The feed is a changelog:
+   each card records what was true when it was written. Write a new dated card and
+   leave every earlier card alone, including its now-superseded figures.
+
+### The documents that describe the suite rather than quote it
+
+9. These carry no teaching figures, so a figure sweep misses them, but each makes
+   a claim about what the suite rests on:
+   - `water_safety_what_this_is.html` — the foundations table names the current
+     LSV edition and any interim source. When an annual report lands, the interim
+     agenda it supersedes comes **out** of that table.
+   - `swim_water_safety_australian_curriculum_alignment.html` — citation footer
+     only; its AC9 code mapping does not move with Victorian figures.
+   - `water_safety_resource_directory.html` — the LSV entry, the footer date and
+     the five `verified <Month> <Year>` strings (four in the meta/JSON-LD block,
+     one in the footer). **This directory catalogues other people's resources, so
+     it goes stale when they publish, not only when figures move.** When a listed
+     body launches, renames or retires a program, add or amend the entry in the
+     same pass. The December 2026 pass added *The Ripple Effect*, LSV's own
+     Years 7–10 program, which had been running since June 2026 without appearing
+     here. If a resource has no public page yet, say so in the entry and give the
+     contact rather than inventing a URL.
+   - `copyright_licensing.html` — the header date badge, the third-party source
+     list, the "what to cite" list, the formal citation block **and** the
+     "statistics throughout this suite are current to" block. A new report from a
+     body already in the table is easy to miss, because the organisation is
+     already listed: check the **titles** in its row, not just the row.
+   - **Fact sheets carry their own date.** A WHO or similar fact sheet is cited by
+     its last-updated date, not by the year of the study behind it. The suite cited
+     `World Health Organization (2024)` in 44 files while quoting the figures from
+     the 1 May 2026 edition; corrected December 2026. Re-check the stamp under the
+     page title whenever the figures are confirmed.
+
+### When a figure reverses direction
+
+10. A figure that flips is not a swap. Two reversed in 2025–26: public pool deaths
+    (zero, then deaths again) and the 15–24 cohort (+21%, then −36% on fewer than
+    five deaths). Both had been taught as facts about the world; both were
+    artefacts of a single year in a small category.
+    When a figure reverses, **teach the reversal**: state both years, state the
+    base, and make the volatility the point. Then record the retired claim in
+    section 3 so a future year that happens to match the old number does not
+    reinstate it.
+
+### Finishing
+
+11. **Order of work:** HTML → regenerate PDFs → update PPTX → re-export deck PDFs
+    → rebuild `WaterSafety.zip`.
+12. **Re-run the audit** (section 5), then re-read this list and confirm steps 6,
+    7, 8 and 9 were actually done. They are the ones that get missed, because none
+    of them is where the numbers are.
 
 ### Where the arithmetic lives
 
-Changing the headline total breaks worked examples, quiz answer keys and multiple-choice distractors. These files contain **calculations**, not just quoted figures — check each one by hand:
+Changing the headline total breaks worked examples, quiz answer keys and
+multiple-choice distractors. These files contain **calculations**, not just quoted
+figures — check each one by hand:
 
 - `advanced_water_safety_year910_quiz_bank.html` — rate calculation Q, answer key, A-standard sample answer
 - `water_safety_interactive_quiz.html` — JavaScript question array, options and feedback strings
 - `water_safety_quiz_question_bank.html` — multiple-choice options and answer reveals
 - `swim_safety_workbook_extension.html` — student working lines, percentage task
-- `advanced_water_safety_year910_teacher.html` — model answers with arithmetic shown
+- `advanced_water_safety_year910_teacher.html` — model answers with arithmetic shown, including the expected-deaths comparison against the national rate
 - `advanced_water_safety_year910_scaffolded.html` — worked rate formula
 - `advanced_water_safety_year910_extension.html` — disaggregation task inputs
+- `advanced_water_safety_year910_data_pack.html` — Activity A (all-location series) and Activity E (coastal series); the two must stay on separate sources
 
 ---
 
@@ -278,6 +451,88 @@ print('PDFs missing citation:', sum(1 for f in pdfs if 'Victorian Drowning Repor
 > **Added October 2026, after three live faults got past this script.** A question-bank option still read `B. 54` while its own answer line read `52`; the interactive quiz claimed "zero deaths at patrolled locations versus 54 at unpatrolled", which is both the discredited unpatrolled claim in a new wording and a stale figure; and a quiz question asked for deaths at *patrolled locations* while its feedback answered for *public swimming pools*. The option/answer check and the two extra `false unpatrolled claim` alternatives above exist because of those three. When a figure changes, grep the option text as well as the prose.
 
 ---
+
+### Checks added December 2026
+
+Each of these catches a failure that actually happened in the 2025–26 migration
+and that the prose checklist did not prevent. Run them with the block above.
+
+```python
+# ---- 1. the worked rate must reproduce the published rate -----------------
+# The suite hard-coded a 6.9M population base for a year after it went stale,
+# so every worked example computed 0.75 while LSV published 0.74.
+DEATHS, RATE = 52, 0.74            # update both each year from the report
+units = round(DEATHS / RATE)       # -> 70 units of 100,000, i.e. 7.0 million
+assert abs(DEATHS / units - RATE) < 0.005, 'population base does not reproduce the published rate'
+stale_base = [f for f in html
+              if re.search(r'\u00f7 (?!%d)\d\d\b|\u00d7 (?!%d)\d\d \(units of 100,000'
+                           % (units, units), open(f, encoding='utf-8').read())]
+print('files using a stale population base:', len(stale_base), stale_base[:4])
+# This one is deliberately noisy: it flags any two-digit divisor that is not
+# the current base, so it also catches historical worked examples (the data
+# pack's 2019-20 rate uses 66.3), lesson counts ("6 x 50 Minutes") and
+# unrelated percentage working. Check each hit rather than trusting the count
+# -- in December 2026 four hits were noise and two were real.
+
+# ---- 2. no stale year label beside a current figure -----------------------
+# A figure swap that leaves the year behind reads as correct and is not.
+PREV_YEAR = r'2024(?:&ndash;|\u2013|-)25'        # update each year
+CURRENT   = r'(?:ten-year average of 49|7% above the ten-year average'
+CURRENT  += r'|0\.74 per 100,000|116 non-fatal)'   # update each year
+mixed = 0
+for f in html:
+    src = open(f, encoding='utf-8').read()
+    for m in re.finditer(rf'[^<>]{{0,70}}{PREV_YEAR}[^<>]{{0,120}}{CURRENT}'
+                         rf'|{CURRENT}[^<>]{{0,120}}{PREV_YEAR}', src):
+        # index.html's What's New changelog legitimately keeps old years
+        if f == 'index.html' and 'Statistics Updated to LSV' in src[max(0, m.start()-900):m.start()]:
+            continue
+        print('  MIXED YEAR in', f, '->', re.sub(r'\s+', ' ', m.group(0))[:90])
+        mixed += 1
+print('mixed-year statements:', mixed)
+
+# ---- 3. every citation footer names the current edition -------------------
+CURRENT_EDITION = 'Victorian Drowning Report 2025\u201326'    # update each year
+wrong = []
+for f in html:
+    src = open(f, encoding='utf-8').read()
+    if 'Data sources cited' not in src:
+        continue
+    foot = src[src.find('Data sources cited'):][:900]
+    if 'Life Saving Victoria' in foot and CURRENT_EDITION not in foot:
+        wrong.append(f)
+print('footers citing a superseded edition:', len(wrong), wrong[:4])
+
+# ---- 4. the changelog must not have been retro-edited ---------------------
+# Each What's New card states the edition it was written about; its figures
+# must match that edition, not the current one.
+idx = open('index.html', encoding='utf-8').read()
+for card in re.findall(r'<article .*?</article>', idx, re.S):
+    if 'LSV 2024\u201325 Report' in card and '123 non-fatal' not in card:
+        print('  RETRO-EDITED: the September card no longer holds its own figures')
+
+# ---- 5. derived demographic shares must reconcile -------------------------
+# VIC-05 was listed in the migration table and still missed the file sweep:
+# "38 of 52 male (73%)" survived in 13 places. A share quoted anywhere must
+# match its own numerator and denominator, and the published percentage.
+MALES, TOTAL, PUBLISHED = 43, 52, 83          # update each year
+assert round(MALES / TOTAL * 100) == PUBLISHED, 'male share does not reconcile'
+bad = 0
+for f_ in html:
+    src = open(f_, encoding='utf-8').read()
+    for m in re.finditer(r'[^<>]{0,60}(\d{1,3}) of (\d{1,3})[^<>]{0,30}', src):
+        if not re.search(r'male|men\b|gender', m.group(0), re.I):
+            continue
+        num, den = int(m.group(1)), int(m.group(2))
+        if den == TOTAL and num != MALES:
+            print('  STALE SHARE in', f_, '->', re.sub(r'\s+', ' ', m.group(0))[:70]); bad += 1
+for f_ in html:
+    src = open(f_, encoding='utf-8').read()
+    for m in re.finditer(r'[^<>]{0,50}(\d{2})(?:\.\d)?%[^<>]{0,40}', src):
+        if re.search(r'male|men\b', m.group(0), re.I) and int(m.group(1)) not in (PUBLISHED, 80):
+            print('  CHECK SHARE in', f_, '->', re.sub(r'\s+', ' ', m.group(0))[:70])
+print('stale demographic shares:', bad)
+```
 
 ## 6. Two claims to keep out
 
