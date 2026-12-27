@@ -1,0 +1,431 @@
+SWIM & WATER SAFETY — UPLOAD PACKAGE, 26 December 2026
+=======================================================
+Upload everything here. Nothing needs deleting.
+Do NOT upload the three Dec2026 zips from the tablet conversation (see end).
+
+CONTENTS
+  52 HTML · 41 PDF · 2 PPTX decks · DATA_PROVENANCE.md · sitemap.xml (52 URLs)
+  · rebuilt WaterSafety.zip
+
+1. THE SLIDE DECKS — NOW UPDATED
+--------------------------------
+Both decks were a full year behind; the December figure sweep missed them
+because the audit script only reads *.html and *.pdf. Your October manual
+edits are preserved — the files were patched run by run, not regenerated.
+
+Figures moved to LSV 2025-26 in both decks: report edition, rate 0.74,
+ten-year average 49, +7% variance, non-fatal 116 (+18%), male split 43/9
+(83%), home/private pools, licence slide and formal citations.
+
+Three faults found that were NOT stale figures but broken reasoning:
+
+  Y9-10 slide 8  hard-coded "52 / 6,900,000", the exact wrong population base
+                 that DATA_PROVENANCE section 4 exists to prevent. It then
+                 asked what happens "if Victoria matched the 0.8 high-income
+                 benchmark" — Victoria is BELOW 0.8, so the task was
+                 incoherent. It now asks for expected deaths at the national
+                 rate (1.13 x 70 = 79) against the 52 recorded.
+
+  Y9-10 slide 8  still carried the retired "60% jump in non-fatal incidents".
+
+  Y7-8  slide 5  showed a headline "46" above the text "Of 52 — 38 male, 14
+                 female". 46 agrees with neither the count nor the percentage.
+                 That slide had been wrong since before the figures went stale.
+
+Two retired claims were rebuilt rather than deleted, so the slides still have
+something to teach:
+  - the "zero public pool deaths" panel is now 65+ (18 deaths, highest of any
+    age group) in Y9-10, and home/private pools (10, nearly double) in Y7-8
+  - the Y7-8 "1 in 8 aged 15-24" slide now teaches the swing itself: 36% below
+    the decade average, after 21% above it the year before
+
+Both decks were rendered and checked page by page. Two layout breaks caused by
+the new text were found and fixed before packaging.
+
+THE DECK PDFs — re-exported, and a naming trap worth knowing
+  The decks' PDF exports do not share the decks' filenames:
+      Swim-Water-Safety_Years_9-10.pptx -> Advanced_Water_Safety_Year_9-10_HPE.pdf
+      Swim_Water_Safety_Years_7-8.pptx  -> Swim_Water_Safety_Year_7_8_HPE.pdf
+  Because neither has an HTML source, every "which PDFs are stale?" check skips
+  them, and I missed them on the first pass for exactly that reason. Both are now
+  re-exported from the updated decks with LibreOffice — the same producer, page
+  size and page count as the originals, so the pipeline is unchanged. Recorded in
+  DATA_PROVENANCE.md so it is not missed again.
+
+  Re-reading the Year 7-8 export turned up one more overclaim: slide 7 said "Most
+  Victorian drownings are at unpatrolled inland sites". Inland is 34%, against
+  coastal 31% and home/other 35% — a plurality, not a majority. It now reads "A
+  third of Victorian drowning deaths happen at inland waterways, nearly all
+  unpatrolled". The slide heading, "Inland waterways kill more Victorians than
+  beaches", is correct at 34% against 31% and was left.
+
+2. COPYRIGHT, LIMITATIONS, DIRECTORY
+------------------------------------
+copyright_licensing.html
+  - header date badge September -> December 2026
+  - SLSA National Coastal Safety Report 2026 added in three places: the
+    source table row, the "what to cite" list, and the formal citation block.
+    Easy to miss because SLSA was already listed — the new report had to be
+    added to its row, not as a new row.
+
+water_safety_what_this_is.html  (this is the limitations page)
+  - new limitation: The Ripple Effect, LSV's own Years 7-10 program, launched
+    June 2026 and DoE-funded, aligned to the same curriculum. The page now
+    says plainly that this suite does not replace it and sits around it.
+  - "51 resources" and "all twelve sources" were both checked and are correct.
+
+water_safety_resource_directory.html
+  - "verified September 2026" -> December 2026 in all five places (four in the
+    meta/JSON-LD block, one in the footer). It was claiming a September
+    verification for links fixed in December.
+  - new entry: The Ripple Effect, with the figures from LSV Annual Report 2026
+    p.24. LSV has no public program page for it, so the entry says so and
+    gives LSV Education's contact rather than carrying an invented URL.
+  - entry heading "LSV Annual Drowning Reports (2023-24 Key Data)" -> 2025-26.
+    The body already carried 2025-26 figures; only the heading was stale.
+
+3. FOUND WHILE CHECKING — FOUR THINGS THAT WERE STILL WRONG
+-----------------------------------------------------------
+  44 files  cited "World Health Organization (2024)" while quoting the figures
+            from the 1 May 2026 fact sheet (300,000 / 92%). A fact sheet is
+            cited by its own date, not the study behind it. Now (2026).
+
+  question  Q5 graded "C — 60% above" as the correct answer for non-fatal
+  bank      drownings. That is the retired figure, marked correct. Now
+            "A — 18% above", with the options rebuilt and an added note that
+            the rate fell 6% while the count rose.
+
+  student   Q1.2b asked students to reason from "ALL drowning deaths occurred
+  workbook  at unpatrolled locations" — a claim LSV does not support. The
+            PRINT variant asked the same question from the retired zero-pool
+            claim. Both rewritten.
+
+  PRINT     also still had "Location: ALL at unpatrolled sites" in its data
+  workbook  table. The PRINT variants are a repeat blind spot: they were
+            missed by the earlier fix for the same claim in the two other
+            workbooks. Worth grepping *_PRINT.html separately in future.
+
+4. KNOWN AND LEFT ALONE
+-----------------------
+  - index.html's September changelog card still quotes 2024-25 figures and the
+    zero-pool claim. That is deliberate: it is a dated changelog entry, not a
+    live claim. The audit's "changelog not retro-edited" check depends on it.
+  - The glossary and interactive quiz still mention the zero-pool year. Also
+    deliberate — both now state it alongside 2025-26 and teach "one year of
+    zero is not a trend", which is the volatility treatment you chose.
+  - Three prose mentions of 0.75 remain, in the Y9-10 teacher guide, the
+    glossary and the index changelog. All three are the documented RLSSA
+    cross-source discrepancy (RLSSA records 53 deaths at 0.75 for the same
+    year LSV records 52 at 0.74) or the explanation of the old base error.
+  - The Ripple Effect card's heading sits alone at the foot of directory page
+    2, with its body on page 3. Forcing the card to stay whole pushes the
+    document to 13 pages with a large blank. The orphan is the cheaper fault.
+  - DATA_PROVENANCE.md now records all of the above, plus two forward-looking
+    checks: the directory goes stale when other organisations publish, not
+    only when figures move; and fact sheets are cited by their own date.
+
+5. THE TABLET PACKAGE — STILL DO NOT UPLOAD
+-------------------------------------------
+It was built on iainharry/swim-water-safety, last pushed 6 October, not the
+live emilie-harrison repo. Uploading it would remove all 41 print-hardening
+blocks, half the <thead> fixes, the whole SLSA coastal strand, and four live
+pages (curriculum coverage, revision guide, VTLM alignment, what-this-is).
+Its genuine findings — 33 dead LSV links, 21 stale VCAA URLs, the non-fatal
+60%, two dead DoE links, the CALD ratio — are all already in this package.
+Its decks are partly migrated but unfinished, and built from the 6 October
+copies that predate your manual edits, so they are not used here either.
+
+6. index.html LINK AUDIT (added after the deck-PDF miss)
+--------------------------------------------------------
+All 89 files index.html links to were checked: every one exists, no PDF is
+behind its HTML source, and both deck PDFs are current. Five further faults
+turned up, none of which a date or filename check would have found.
+
+  9-10 deck     still linked victoriancurriculum.vcaa.vic.edu.au, the Version
+                1.0 site. The December sweep fixed 21 of these across 18 HTML
+                files but never looked inside the decks. Now f10.vcaa.vic.edu.au,
+                and the deck PDF re-exported.
+
+  scaffolded    "Zero deaths in Victorian public swimming pools - the first time
+  workbook      since 2019-20. But 25% of deaths were in home environments."
+                The retired claim, stated as current, with the old 25%. The same
+                file had already had its male split updated to 43 of 52, so it
+                was swept once and only partly.
+
+  Y9-10         same claim in its prevention-strategies list, same partial sweep.
+  workbook
+
+  revision      half-migrated, which is worse than either state: the public-pool
+  guide         answer cited 2025-26 while the rest of the Q&A sat on 2024-25,
+                so a student could not tell which year they were revising. Its
+                location shares were also the old ones (coastal 38 / inland 29 /
+                home 25) against the current 34 / 31 / 35, and the 15-24 answer
+                still said "seven, about one in eight".
+
+  organisation  three different numbers for the same thing: the directory said
+  count         23 organisations, one index card said 11, another said 23. The
+                actual count is 18. All now 18, and the index card rewritten to
+                name SLSA and The Ripple Effect.
+
+The first four were missed by the earlier audit because its pattern list did
+not contain them. That is the real lesson here: the audit only finds what it is
+told to look for, so a pattern has to be added the moment a new wrong figure is
+discovered, not after the sweep.
+
+7. TWO THINGS FOR YOU TO DECIDE (not changed)
+---------------------------------------------
+  a) Ten resources are linked from index.html as HTML only, with no PDF card,
+     although their PDFs exist and 31 of the other 41 pairs offer both:
+       hpe_curriculum_comparison        water_safety_prevention_priorities
+       swim_safety_poster_pack          water_safety_revision_guide
+       swim_safety_student_workbook_PRINT  water_safety_scenario_cards
+       water_safety_assessment_gradebook   water_safety_vtlm_alignment
+       water_safety_curriculum_coverage    water_safety_what_this_is
+     The poster pack, scenario cards and PRINT workbook are the odd ones: the
+     PDF is the point of those three. Adding ten cards changes the page's
+     length and layout, so I have left it to you.
+
+  b) AUSTSWIM has two full entries in the directory - one in its own section,
+     one under "Recommended Resource Combination for Victorian Schools". That
+     second section has eight organisation cards filed under it (AIATSIS,
+     Reconciliation Australia, ARC, Heart Foundation, Consumer Affairs, World
+     Bank, AUSTSWIM, SLSA) which are not a "recommended combination" at all -
+     they look appended under the wrong heading. Both are pre-existing and
+     structural, so I have not touched them.
+
+8. DIRECTORY RESTRUCTURED (replaces item 7b)
+--------------------------------------------
+The eight cards filed under "Recommended Resource Combination" have been moved
+to where they belong. The directory now runs 10 numbered categories:
+
+   1  Victorian Government & Curriculum-Aligned   (+ Consumer Affairs Victoria)
+   2  Life Saving Victoria
+   3  Royal Life Saving Society Australia
+   4  Surf Life Saving Australia                  [new section]
+   5  AUSTSWIM                                    [duplicate merged in]
+   6  Paddle Australia
+   7  Parks Victoria
+   8  First Aid & Emergency Response              [new section: ARC, Heart Foundation]
+   9  First Nations Perspectives & Cultural Safety [new: AIATSIS, Reconciliation Aust.]
+  10  High-Quality International Resources        (+ World Bank Open Data)
+
+then the two unnumbered closing sections as before (dry-land teaching approaches,
+and the "best combo" recommendation, which now contains only the combo itself).
+
+SLSA was the worst-placed: a national peak body, the source of BeachSafe and of
+the National Coastal Safety Report this suite now cites, sitting last on the page
+under a heading it had nothing to do with. It now sits with the other peak bodies.
+
+Corroboration that this was the intended structure: the index card for the
+directory PDF already described categories named "First Aid & Emergency" and
+"First Nations & Cultural" — sections that did not exist in the file. The cards
+had been appended under the wrong heading at some point and the index was never
+reconciled.
+
+AUSTSWIM's two entries are merged into one. The duplicate carried content the
+original lacked — the TSWS qualification as the professional-learning pathway,
+and the VC2HP8M01 / VC2HP10M01 codes — so that was folded in rather than deleted.
+
+The eight relocated cards were also brought into the file's own design system.
+They had been using badge classes the stylesheet never defined (atsi, emergency,
+gov, org) propped up by inline gradients, bare monospace links instead of the
+.rc-links component, and an undefined .rc-tag.red. Badge classes for slsa,
+emergency and atsi are now properly defined, .rc-tag.red added, all inline styles
+removed, and every bare link converted to .rc-link.
+
+Counts, which disagreed three ways, are now consistent at 18 organisations across
+10 categories in both the directory and index.html. Two further index claims were
+wrong and are fixed: the directory PDF card said 28 organisations across 7
+categories and listed categories that do not exist (Accessibility, Typography);
+and the Australian Curriculum V9.0 card claimed "18 organisations summarised
+across 7 categories", which belongs to the directory, not that guide — its
+localisation section is a 13-row swap/keep/check table, and the card now says so.
+
+Verified after the move: every h3 preserved except the merged AUSTSWIM duplicate,
+every URL preserved, div balance 180/180, no undefined classes, no inline-styled
+badges, 20 resource cards, 12 pages.
+
+One genuine loss was caught and repaired during this check: my normaliser used a
+link's displayed text as its href, and the Heart Foundation card displayed
+heartfoundation.org.au while pointing at its CPR-training page. Both URLs are now
+present as separate links.
+
+9. THREE PDF CARDS ADDED - AND A CORRECTION I OWE YOU
+------------------------------------------------------
+index.html now carries PDF cards for the poster pack, scenario cards and PRINT
+workbook, placed beside their HTML cards in the existing PDF-card style. Both
+formats are now linked for 34 of the 41 pairs, up from 31.
+
+But adding the poster pack card meant reading the poster pack, and it was the
+worst file in the suite.
+
+  54      "Fatal drownings in Victoria in 2024-25 - the most in decades"
+  1 in 5  "Drowning victims were aged 15-24 years old"
+  0       "Deaths in 2024-25 occurred at patrolled beach locations"
+  132     "Non-fatal drownings in 2024-25 - 18% above the the 10-year average"
+  50%     "Of deaths happened over the summer months (Dec-Feb)"
+  4x      "Males are four times more likely to drown than females"
+
+Every one of those was wrong. The first three are claims the September 2026
+changelog says were REMOVED from the suite - they survived here, on the one
+artefact designed to be laminated and left on a classroom wall for a term. The
+count was never 54, "the most in decades" is the retired claim verbatim, and
+132 was not the figure for any year. Even 50% summer was wrong: LSV records 37%.
+
+Corrected, all sourced to LSV 2025-26:
+  52   7% above the ten-year average of 49
+  34%  at inland waterways, nearly all unpatrolled
+  83%  male - 43 of the 52
+  116  non-fatal, 18% above the ten-year average of 98
+  37%  in summer - but spring was the deadliest in 22 years (VIC-18)
+  35%  in home and other settings, where no lifeguard can reach
+The JSON-LD, meta, og: and twitter: descriptions carried "LSV 2024-25" in four
+places and are updated, as is the index card that described the poster.
+
+THE CORRECTION: I told you earlier that Branch B's claims about "54 deaths" and
+"highest in a decade" were not present in this branch, so nothing was done. That
+was wrong. They were present, in the poster pack, and my search missed them
+because I searched for the literal strings "54 deaths" and "highest in a decade"
+while the poster had "54" in one element, "Fatal drownings" in the next, and the
+wording "the most in decades". Branch B was right and I dismissed it. Worth
+assuming its other dismissed findings deserve a second look rather than my word.
+
+Still HTML-only, with no PDF card (your call, lower priority - these are
+reference documents rather than things you hand out):
+  hpe_curriculum_comparison        water_safety_revision_guide
+  water_safety_assessment_gradebook  water_safety_vtlm_alignment
+  water_safety_curriculum_coverage   water_safety_what_this_is
+  water_safety_prevention_priorities
+
+10. THE THREE FILES YOU ASKED ABOUT - AND WHAT THE CHECK UNCOVERED
+-------------------------------------------------------------------
+ANSWER: no, they were not aligned. There were zero cross-references between
+the three. Worse, the multilingual parent sheet contradicted the evidence brief
+on the facts.
+
+ALIGNMENT, now done:
+  - The literacy unit's Lesson 4 told students to "design an original water
+    safety campaign for a specific Victorian at-risk group" and to cite "a
+    Victorian statistic", with no route to the brief that lists LSV's six actual
+    priority groups for 2026-27 and their disaggregated data. Students would
+    have googled a figure and reproduced exactly the misreadings the brief
+    exists to prevent. Lesson 4 now opens by directing them to the brief.
+  - More pointedly: the brief's sections 3 and 4 argue that knowing the risk
+    does not reliably change behaviour, and ask whether a social media campaign
+    works at all. The literacy unit had students build a campaign without ever
+    meeting that argument. The new callout says plainly that their campaign has
+    to survive it, not ignore it.
+  - Lesson 2 had students analyse LSV, SLSA and RLSS UK campaigns. It now also
+    analyses the suite's own multilingual parent sheet - the one artefact where
+    they can see audience analysis turn into design decisions, aimed at the
+    cohort the brief identifies as most over-represented.
+  - The brief now points forward to the literacy unit in "How to use this brief".
+  - A dead lsv.com.au/community URL in the literacy unit was corrected.
+
+WHAT THE CHECK UNCOVERED - a stale cluster nobody had migrated
+--------------------------------------------------------------
+The brief quotes the multicultural figures, so I checked them. The entire
+multicultural decade strand was still on LSV 2024-25:
+
+     185 deaths  ->  189          37%  ->  39%
+     22% unknown ->  24%          "since 2015-16" -> "since 2016-17"
+
+40+ instances across 12 HTML files and six slides of the Year 9-10 deck. The
+December sweep missed all of it because it searched for the LSV report title
+and for figures tied to a single year, and the decade figures carry neither.
+Derived statements had to move with them: the 15-24 gap is seven percentage
+points now, not nine; 2025-26 had 17 multicultural deaths with 66% unknown
+country of birth, not 12 with 75%.
+
+Two mechanical traps worth knowing, both found here:
+  - numbers split across tags, like <strong>22%</strong>, defeat a plain-text
+    search
+  - dates written as entities, like 2015&ndash;16, defeat any regex assuming a
+    one-character dash
+
+THE MULTILINGUAL PARENT SHEET WAS THE WORST FILE IN THE SUITE
+--------------------------------------------------------------
+It is the document that goes home to families - including the multicultural
+families the brief identifies as most at risk - and in all four languages it
+said:
+
+     54 fatal drownings in 2023-24, the most in over a decade
+     nearly 1 in 5 victims aged 15-24
+     ALL 54 deaths occurred at unpatrolled locations
+     0 deaths at supervised locations
+
+Two editions out of date, and three of those four are claims the September 2026
+changelog records as removed from the suite. The English prose had been
+migrated to 2025-26 at some point; the stat boxes directly beneath it had not,
+so the English panel contradicted itself on the same screen. The translations
+had not been touched at all.
+
+All four panels now carry 52 deaths (7% above the ten-year average of 49), 35%
+in home and other settings, and fewer than five aged 15-24 with the volatility
+stated. The Chinese, Hindi and Burmese text was rewritten to match. As with the
+existing translations, these have not been checked by a native speaker - worth
+doing before this sheet goes to families, and more worth doing now that the
+numbers are right.
+
+THE SAME CLAIMS, FOUND IN SIX MORE PLACES
+------------------------------------------
+Searching for them properly turned up the retired claims being used as live
+evidence elsewhere:
+  teacher professional learning  54 deaths, 73% male, 40% CALD, 0 at patrolled
+                                 locations - a file that trains teachers
+  simplified workbook            "ZERO deaths happened at patrolled beaches",
+                                 "1 in 5", "males 4 times more likely"
+  parent info sheet              54 (with the year already migrated to 2025-26),
+                                 0 at patrolled locations, 1 in 5
+  quiz question bank             two graded answers resting on retired claims
+  glossary                       "the contrast with zero deaths at patrolled
+                                 locations is the most compelling argument",
+                                 in the sentence after one that says deaths
+                                 returned in 2025-26
+  Year 7 lesson outline          "(e.g. zero deaths at patrolled locations)" as
+                                 the evidence students should cite
+  scaffolded workbook            "73% of deaths (43 of 52) were male" - 43/52
+                                 is 83%, so it contradicted itself
+
+All corrected and all PDFs rebuilt, plus the Year 9-10 deck and its PDF export.
+
+11. DATA_PROVENANCE.md UPDATED
+-------------------------------
+The write that was blocked earlier went through on the second request. Six
+changes, four of them corrections to text that now contradicted the files it
+governs:
+
+  - The VIC-11 caution note still read "22% over the decade, 75% of 2024-25
+    cases, 37% is a lower bound". Now 24%, 66% of 2025-26, 39%.
+  - The retired-claims table said LSV "reports 37% since 2015-16". Now 39%
+    since 2016-17.
+  - Two upkeep notes (the interleaved retrieval sets, the community project
+    research scaffold) still pointed at the 37% / 22% figures.
+  - The "On the two Victorian sources" paragraph was entirely pre-migration.
+    It called the 2024-25 report the spine, described VIC-14 as covering "the
+    following year", said the two sources "agree exactly on the rate, 0.75",
+    and instructed a migration that had already happened. Rewritten - and the
+    change is substantive, not cosmetic: the two sources now cover the SAME
+    year and disagree slightly (LSV 52 at 0.74, RLSSA 53 at 0.75). That is
+    better teaching material than the old agreement was, and the note now says
+    so and warns against "correcting" it to one number.
+
+Two source-level inconsistencies are now recorded rather than silently resolved:
+  - LSV's own report says "39% of all drowning deaths (23% unknown)" in its
+    text and labels the same chart "Unknown 24%". The suite uses 24%, the chart
+    value, and the file now says why.
+  - The report also gives "17% unknown for 2015-16 to 2024-25". That looked
+    like a third conflicting number but is not: it is the PREVIOUS decade
+    window. The current window reads 24% because it drops 2015-16 and adds
+    2025-26, where 66% of cases are unknown. Recorded so nobody re-opens it.
+
+Three new audit checks were added and all three were run against the repo:
+  6. the decade figures as a SET (count, share, unknown share, window), with
+     tags stripped first so a figure inside <strong> is still found
+  7. entity-encoded dates, which defeat any regex assuming a one-character dash
+  8. a diff of every *_PRINT.html against its base on claim-bearing text
+
+Check 8 found a real divergence within a minute of being written: the student
+workbook and its PRINT variant had ended up asking DIFFERENT versions of
+question 1.2b, because I rewrote each separately. A class using both would have
+had mismatched questions. The PRINT variant is now aligned to the base.
