@@ -114,9 +114,23 @@ Updated October 2026 to the National Drowning Report 2026 (covering 1 July 2025 
 | VIC-13 | Male / female rate | **1.23** vs **0.25** per 100,000 | LSV 2025–26, p.6 | 2 |
 | VIC-14 | Victoria cross-check (national source) | **53 deaths** in 2025/26 at **0.75 per 100,000** — no change against Victoria’s own ten-year average of 0.75; 83% male; ocean–harbour 28%, rivers–creeks 23%, pools 21% | RLSSA NDR 2026, p.88 | 2 |
 
-> **Caution when quoting VIC-11.** Country of birth was unknown in 22% of cases over the decade, and in 75% of 2024–25 cases specifically. The 37% is a lower bound, not a point estimate. Always state the limitation — it is stronger teaching material than the number alone.
+> **The source disagrees with itself on the unknown share.** The LSV 2025–26 report states "39% of all drowning deaths (23% unknown)" in its text (p.20) and labels the same chart "Unknown 24%" (p.21). The suite uses **24%**, the chart value. The difference is immaterial to any teaching use, but record it rather than quietly pick one: if a student or a reviewer finds 23% in the report, the suite should be able to say why it says 24%.
+>
+> **The 17% figure is not a contradiction.** The report also gives "country of birth unknown for 17% of cases 2015–16 to 2024–25". That is the *previous* decade window. The current window (since 2016–17) is 24% because it drops 2015–16 and adds 2025–26, where 66% of cases are unknown. Check which window a figure belongs to before treating two unknown-shares as inconsistent.
+>
+> **Caution when quoting VIC-11.** Country of birth was unknown in **24%** of cases over the decade, and in **66%** of 2025–26 cases specifically. The **39%** is a lower bound, not a point estimate. Always state the limitation — it is stronger teaching material than the number alone.
+>
+> **This cluster was missed by the December 2026 sweep and migrated on 26 December 2026.** The whole multicultural decade strand — 185 deaths, 37%, 22% unknown, "since 2015–16" — survived in more than 40 places across 12 HTML files and six slides of the Year 9–10 deck. The sweep missed it because it searched for the LSV report title and for figures tied to a single year, and the decade figures carry neither. **The decade figures move as a set: the count, the share, the unknown share and the window. Search for all four, every time.** Derived statements move with them — the 15–24 gap against the all-ages share is now seven percentage points, not nine.
+>
+> Two mechanical traps found in the same pass, both now worth building into any search:
+> - A figure split across tags defeats a plain-text pattern. `<strong>22%</strong>` is invisible to a search for "unknown in 22%".
+> - A date written with an HTML entity defeats any regex that assumes a one-character dash. `since 2015&ndash;16` does not match `since 2015.{0,3}16`.
 
-> **On the two Victorian sources.** The suite’s Victorian spine is the LSV *Victorian Drowning Report 2024–25* (52 deaths, 2024–25), because LSV publishes Victorian detail the national report does not carry — non-fatal drownings, home environments, public pools, multicultural breakdowns. VIC-14 is the *national* report’s independent Victorian figure for the following year (53 deaths, 2025/26). The two are different years from different publishers using different methods, so they are not in conflict. They agree exactly on the rate, 0.75 per 100,000, which is why rate comparisons against the national figure remain valid even though the underlying years differ. When the LSV 2025–26 report lands, migrate the Victorian spine to it and re-check VIC-14 against it.
+> **On the two Victorian sources.** The suite’s Victorian spine is the LSV *Victorian Drowning Report 2025–26* (52 deaths at 0.74 per 100,000), because LSV publishes Victorian detail the national report does not carry — non-fatal drownings, home and other settings, aquatic facilities, multicultural breakdowns. VIC-14 is the *national* report’s independent Victorian figure for the **same** year (53 deaths at 0.75, RLSSA NDR 2026).
+>
+> **This changed with the December 2026 migration and the change matters.** Until then the two sources covered different years and agreed exactly on the rate, so the suite could treat them as interchangeable for rate comparisons. They now cover the same year and disagree slightly on both count and rate — one death and one hundredth — because they use different inclusion criteria and different population denominators. That is not an error in either source, and it is better teaching material than the old agreement was: it is a clean, small, real example of why a figure needs its publisher attached. **Never mix one publisher’s count with the other’s rate.** Where the suite shows both (the Year 9–10 teacher guide and the glossary), the discrepancy is stated deliberately — do not "correct" it to a single number.
+>
+> Migrate the Victorian spine again when the LSV *2026–27* report lands, and re-check VIC-14 against it then.
 
 ---
 
@@ -220,7 +234,7 @@ must never be set beside the LSV total without saying so.
 | National rate "1.2 per 100,000" | Unsourced | NAT-01 |
 | National rate "1.31 per 100,000" | Correct for 2024/25 but superseded; the 2025/26 rate is 1.13 | NAT-01 |
 | "1.43:1 CALD over-representation" | Derived from two unsourced inputs (40% of deaths, 28% of population); LSV publishes no such ratio | VIC-11, with the data limitation stated |
-| "~40% of deaths were CALD — highest ever recorded" | Contradicts LSV, which reports 37% since 2015–16; the "highest ever recorded" claim was unsupported | VIC-11 |
+| "~40% of deaths were CALD — highest ever recorded" | Contradicts LSV, which reports 39% since 2016–17; the "highest ever recorded" claim was unsupported | VIC-11 |
 | WHO "90%" and "320,000" | WHO's current fact sheet states 92% and around 300,000 | GLOB-01 |
 | "32% born overseas, from 53% of cases" | Correct for NDR 2025 but superseded | NAT-03 |
 | **"Zero drowning deaths in public pools — the first time since 2019–20"** | **Correct for 2024–25 but now false.** The 2025–26 report records aquatic-facility deaths against a decade average of 1. The claim appeared in 19 files and was taught as a notable fact; it must not be reinstated when a future year happens to record zero again, because a single-year zero in a small category is not a trend | VIC-08 |
@@ -234,9 +248,9 @@ One further correction, made in September 2026: a Year 9–10 extension task ask
 
 > **New in October 2026.** `water_safety_revision_guide.html` carries Victorian figures in its self-quiz answers (questions 1–4). It is a student handout, so a stale figure there is read by students without a teacher mediating it — update it in the same pass as the workbooks.
 
-> **Interleaved retrieval sets, October 2026.** Both question banks now carry a 12-question interleaved set at the end (`IL1`–`IL12`). The Year 9–10 set quotes the Victorian and national rates, the 37% multicultural figure and its 22% unknown caveat; the Year 7–8 set quotes the home-environment share. Update these with the rest — a question bank is the easiest place for a stale figure to survive, because nobody re-reads it.
+> **Interleaved retrieval sets, October 2026.** Both question banks now carry a 12-question interleaved set at the end (`IL1`–`IL12`). The Year 9–10 set quotes the Victorian and national rates, the 39% multicultural figure and its 24% unknown caveat; the Year 7–8 set quotes the home-environment share. Update these with the rest — a question bank is the easiest place for a stale figure to survive, because nobody re-reads it.
 
-> The Year 9–10 community project guide now carries the 22%-unknown caveat inside its research scaffold (step 4). Update it with VIC-11.
+> The Year 9–10 community project guide now carries the 24%-unknown caveat inside its research scaffold (step 4). Update it with VIC-11.
 
 > **The PowerPoint decks are covered from October 2026.** Both decks were found still carrying Victorian Curriculum **v1.0** codes (`VCHPE…`), the banned "worst in over a decade" claim, a non-fatal figure of +60% against the correct +37%, the patrolled-sites framing, and a 1-in-5 / 20% figure for the 15–24 share against the correct 1-in-8 / 13%. They had been missed by every earlier pass because the audit script only reads `*.html` for claim patterns and `*.pdf` for stale figures. **When figures change, check `*.pptx` too** — unzip and grep `ppt/slides/slide*.xml`.
 
@@ -568,3 +582,56 @@ Every HTML page, every PDF and both decks carry the citation block. Keep it ther
 ---
 
 *Generated from a scan of the live repository, September 2026. Regenerate rather than hand-edit if file names change.*
+
+### Checks added 26 December 2026
+
+Three failures found on 26 December that every earlier check missed. Each one
+survived because the search pattern made an assumption about how the figure was
+written, not about what it said.
+
+```python
+# ---- 6. the decade figures move as a set ---------------------------------
+# The multicultural strand (count, share, unknown share, window) was migrated
+# as four independent figures, so three of them were left behind in 40+ places.
+# Set all four from VIC-11 each year and fail if any PREVIOUS value survives.
+DECADE = {'count': '189', 'share': '39%', 'unknown': '24%', 'window': '2016\u201317'}
+SUPERSEDED = {'count': '185', 'share': '37%', 'unknown': '22%', 'window': '2015\u201316'}
+CALD = re.compile(r'multicultural|CALD|country of birth|born overseas|lower bound', re.I)
+for key, old in SUPERSEDED.items():
+    hits = []
+    for fn in html:
+        src = open(fn, encoding='utf-8').read()
+        # strip tags so a figure split across <strong> is still found
+        flat = re.sub(r'<[^>]+>', '', src)
+        for m in re.finditer(re.escape(old), flat):
+            if CALD.search(flat[max(0, m.start() - 320):m.end() + 220]):
+                hits.append(fn); break
+    print(f'superseded decade {key} ({old} -> {DECADE[key]}):', len(hits), hits[:4])
+
+# ---- 7. entity-encoded dates ---------------------------------------------
+# 'since 2015&ndash;16' does not match a regex that assumes a one-character
+# dash, so a year-window search silently passes over it.
+for fn in html:
+    flat = re.sub(r'&ndash;|&mdash;|&#8211;', '\u2013', open(fn, encoding='utf-8').read())
+    n = len(re.findall(r'since 2015\u201316', flat))
+    if n:
+        print('  entity-encoded stale window in', fn, 'x', n)
+
+# ---- 8. the PRINT variants are a separate file ---------------------------
+# Every *_PRINT.html was skipped by two separate fixes because the sweep
+# matched on the base stem. Diff each pair on their claim-bearing text.
+for fn in [x for x in html if x.endswith('_PRINT.html')]:
+    base = fn.replace('_PRINT.html', '.html')
+    if base in html:
+        strip = lambda p: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', open(p, encoding='utf-8').read()))
+        a, b = strip(base), strip(fn)
+        for pat in [r'[Aa]ll \d+ .{0,60}unpatrolled', r'zero.{0,30}public (?:swimming )?pool', r'\b25% of deaths']:
+            if re.search(pat, b) and not re.search(pat, a):
+                print(f'  PRINT variant {fn} still carries a claim fixed in {base}: {pat}')
+```
+
+**The deck PDFs are not covered by any `*.pdf` check that pairs a PDF with an
+HTML stem**, because they have no HTML source and their names do not match
+their decks. See the mapping table in section 4. Re-export both by hand after
+any deck edit and confirm page count still equals slide count.
+
