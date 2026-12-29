@@ -503,7 +503,8 @@
   @media print {
     body { background: #fff; padding: 0; }
     .page-header { background: #0a3d62; }
-    .poster-drsabcd, .poster-flags, .poster-stats { page-break-after: always; }
+    .poster-label { break-before: page; page-break-before: always; }
+    .poster-drsabcd, .poster-flags, .poster-stats, .poster-swimsafe { break-inside: avoid; page-break-inside: avoid; box-shadow: none !important; }
     .print-note { display: none; }
   }
 
@@ -548,6 +549,7 @@
   ]
 }
 </script>
+<style>/* flag drawn as one background so print cannot blank it */.flag-bw,.colour-keep .flag-bw,.flag-icon.bw-check{background:conic-gradient(#fff 0 25%,#111 0 50%,#fff 0 75%,#111 0)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.flag-bw>div,.bw-check>div{background:transparent!important}.answer-line,.ans-line,.flag-name,.flag-write,.flag-analysis,.colour-keep .flag-name{overflow:hidden}</style>
 </head>
 <body>
   <!-- Skip navigation — WCAG 2.4.1 -->
@@ -569,7 +571,7 @@
 </div>
 
 <div class="print-note" id="main-content">
-  <strong>🖨 Teacher Print Note:</strong> Each poster below is designed for <strong>A3 colour printing</strong>. Laminate for permanent classroom display. These align with the <strong>Safety (S)</strong> and <strong>Lifelong Physical Activities (LPA)</strong> focus areas of the Victorian Curriculum F–10 Version 2.0, and support content descriptions VC2HP8P09 · VC2HP8P10 · VC2HP8M01. Content draws on best practice from <strong>Life Saving Victoria (LSV)</strong>, <strong>Royal Life Saving Society Australia (RLSSA)</strong>, <strong>Surf Life Saving Australia</strong>, and <strong>St John Ambulance Victoria</strong>. Pair with the <strong>Scenario Activity Cards</strong> and <strong>Student Workbook</strong> for a complete dry-land unit.<br><br>
+  <strong>🖨 Teacher Print Note:</strong> Each poster below is designed for <strong>A3 colour printing</strong>. Laminate for permanent classroom display. These align with the <strong>Safety (S)</strong> and <strong>Lifelong Physical Activities (LPA)</strong> focus areas of the Victorian Curriculum F–10 Version 2.0, and support content descriptions VC2HP8P08 · VC2HP8P09 · VC2HP8P10 · VC2HP8M01. Content draws on best practice from <strong>Life Saving Victoria (LSV)</strong>, <strong>Royal Life Saving Society Australia (RLSSA)</strong>, <strong>Surf Life Saving Australia</strong>, and <strong>St John Ambulance Victoria</strong>. Pair with the <strong>Scenario Activity Cards</strong> and <strong>Student Workbook</strong> for a complete dry-land unit.<br><br>
   <strong>Contents:</strong> Poster 1 — DRS ABCD Emergency Response · Poster 2 — Beach Flags &amp; Water Safety · Poster 3 — Victoria's Drowning Statistics · Poster 4 — LSV SwimSafe Rules
 </div>
 
@@ -633,13 +635,13 @@
   </div>
 
   <div class="footer-note">
-    ⚠️ <strong>CRITICAL RULE — THROW, DON'T GO:</strong> Most drowning bystanders who enter the water to help also drown. Always attempt a reach or throw rescue first. Call 000 before anything else.
+    ⚠️ <strong>CRITICAL RULE — THROW, DON'T GO:</strong> Untrained bystanders who enter the water to help can become the next victim. Check for danger, call 000 (or send someone to), then reach or throw from the edge.
   </div>
 
   <div class="source-bar">
     Sources: St John Ambulance Victoria – https://www.stjohnvic.com.au/first-aid-resources/ | Life Saving Victoria – https://lsv.com.au | 
     Royal Life Saving Society Australia – https://www.royallifesaving.com.au | AUSTSWIM – https://austswim.com.au |
-    Curriculum: Victorian Curriculum 2.0 HPE VC2HP8P10 – https://f10.vcaa.vic.edu.au |
+    Curriculum: Victorian Curriculum 2.0 HPE VC2HP8P08 – https://f10.vcaa.vic.edu.au |
     DE Swimming Policy – https://www2.education.vic.gov.au/pal/swimming-instruction-and-water-safety-education/policy
   </div>
 </div>
@@ -663,7 +665,7 @@
       <div class="flag-icon red" style="display:flex;align-items:center;justify-content:center;font-size:1.3rem;color:#fff;">🚫</div>
       <div class="flag-text">
         <h3>🔴 Single Red Flag</h3>
-        <p><strong>Dangerous conditions.</strong> Strong surf, large waves or powerful rip currents. Do not swim unless you are an experienced swimmer.</p>
+        <p><strong>Dangerous conditions.</strong> NO SWIMMING — the beach is closed. Do not enter the water, however well you swim.</p>
       </div>
     </div>
     <div class="flag-card">
@@ -694,9 +696,10 @@
       <div class="flag-icon" style="background:linear-gradient(135deg,#9b59b6,#8e44ad);display:flex;align-items:center;justify-content:center;font-size:1.5rem;">🪼</div>
       <div class="flag-text">
         <h3>🟣 Purple Flag</h3>
-        <p><strong>Dangerous marine life.</strong> Jellyfish, stingrays or similar have been spotted. Swim with caution.</p>
+        <p><strong>Dangerous marine life.</strong> Jellyfish, stingrays or similar have been spotted. Stay out of the water and ask a lifeguard.</p>
       </div>
     </div>
+    <p style="grid-column:1/-1;max-width:none;width:100%;margin:12px 0 0;font-size:0.95rem;font-weight:600;"><strong>Two more on BeachSafe’s Australian list:</strong> 🟡 Yellow flag = caution, hazards in the water. 🔴⬜ Red &amp; white quartered flag = EMERGENCY, get out of the water now.</p>
   </div>
 
   <div class="rip-tip">
@@ -729,7 +732,7 @@
     </div>
     <div class="stat-block">
       <div class="big-num teal">34%</div>
-      <div class="stat-label">Of deaths were at inland waterways — rivers, lakes and dams, nearly all unpatrolled</div>
+      <div class="stat-label">Of deaths were at inland waterways — rivers, creeks, lakes and dams — the leading location this year</div>
     </div>
     <div class="stat-block">
       <div class="big-num yellow">83%</div>
@@ -741,7 +744,7 @@
     </div>
     <div class="stat-block">
       <div class="big-num teal">37%</div>
-      <div class="stat-label">Of deaths happened in summer (Dec–Feb) — but spring was the deadliest in 22 years</div>
+      <div class="stat-label">Of deaths happened in summer (Dec–Feb) — still the deadliest season, though spring had its highest toll in 22 years</div>
     </div>
     <div class="stat-block">
       <div class="big-num yellow">35%</div>
@@ -752,7 +755,7 @@
   <div class="risk-factors">
     <div class="risk-card">
       <h3>⚠️ Highest Risk Settings</h3>
-      <p>Rivers, lakes, dams and unpatrolled beaches account for the majority of Victorian drowning deaths. Inland waterways have hidden currents, cold water, and submerged hazards.</p>
+      <p>Inland waterways (34%) and the home and other settings (35%) each took more lives than the coast (31%). Inland waterways have hidden currents, cold water, and submerged hazards.</p>
     </div>
     <div class="risk-card teal-border">
       <h3>💡 Why Young People Are at Risk</h3>
@@ -782,7 +785,7 @@
   </div>
 
   <div class="source-bar">
-    Sources: Life Saving Victoria Drowning Report 2023–24 – https://lsv.com.au/what-we-do/research-advocacy | 
+    Sources: Life Saving Victoria, Victorian Drowning Report 2025–26 – https://lsv.com.au/what-we-do/research-advocacy | 
     Victorian Government Water Safety – https://www.vic.gov.au/water-safety |
     Royal Life Saving Society Australia – https://www.royallifesaving.com.au |
     CDC Drowning Prevention – https://www.cdc.gov/drowning/prevention |
@@ -836,7 +839,7 @@
   </div>
 
   <div class="footer-note" style="background:rgba(255,214,0,0.1); border-left-color:#ffd600; color:#ffe066;">
-    🌊 <strong>BONUS RULE — THROW, DON'T GO:</strong> If someone is in trouble in the water, do NOT jump in to save them — most untrained bystanders who enter the water to help also drown. Throw a rope, towel, pool noodle, esky lid, or any floating object from the bank. Stay safe so you can keep helping.
+    🌊 <strong>BONUS RULE — THROW, DON'T GO:</strong> If someone is in trouble in the water, do NOT jump in to save them — untrained bystanders who enter the water to help can become the next victim. Throw a rope, towel, pool noodle, esky lid, or any floating object from the bank. Stay safe so you can keep helping.
   </div>
 
   <div class="source-bar">

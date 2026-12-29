@@ -2,7 +2,7 @@
 
 **Purpose.** Every published statistic in the Swim & Water Safety Teaching Hub, where it came from, and exactly which files carry it. Written so the annual data refresh is a checklist rather than a re-audit.
 
-**Last verified:** December 2026 (Victorian spine migrated to the LSV *Victorian Drowning Report 2025–26*, released November 2026; coastal figures from SLSA NCSR 2026; national figures from RLSSA NDR 2026)
+**Last verified:** 29 December 2026, by a full read of every page and both decks against the source reports (Victorian spine migrated to the LSV *Victorian Drowning Report 2025–26*, released November 2026; coastal figures from SLSA NCSR 2026; national figures from RLSSA NDR 2026)
 **Current data year:** Victoria — LSV Victorian Drowning Report 2025–26 (full year) · National — RLSSA National Drowning Report 2026 (2025/26) · Coastal — SLSA National Coastal Safety Report 2026 (2025/26)
 
 ---
@@ -17,7 +17,7 @@
 | Summer Coastal Drowning Report | Surf Life Saving Australia | March | Dec–Feb summer just ended |
 | National Coastal Safety Report | Surf Life Saving Australia | October | Previous financial year |
 
-The Victorian report is the one that matters most here — it drives the majority of figures below. Expect the 2025–26 edition around **October–December 2026**.
+The Victorian report is the one that matters most here — it drives the majority of figures below. The 2025–26 edition was released in November 2026. Expect the 2026–27 edition around **October–December 2027**.
 
 > LSV's figures are provisional. The 2024–25 report states that all suspected unintentional drowning cases remained open on the National Coronial Information System at compilation, so numbers may be revised in later editions.
 
@@ -41,6 +41,15 @@ These change every year. This is the core update list.
 | VIC-10 | Location split | **Inland 34% (18) / Coastal 31% (16) / Home 31% / Other 4%** — inland now leads; coastal fell 18% on the decade average | LSV 2025–26, p.7, 8 | 3 — `swim_safety_teacher_workbook.html`<br>`swim_safety_workbook_extension.html`<br>`water_safety_revision_guide.html` |
 
 ---
+
+| VIC-29 | Annual series, all locations | 2015–16 to 2025–26: 47, 43, 38, 53, **34**, **64**, 49, 52, 53, 52, **52**. Rates: 0.76, 0.68, 0.59, 0.81, 0.51, 0.98, 0.74, 0.77, 0.76, 0.74, 0.74 | LSV 2025–26, p.8 chart | `advanced_water_safety_year910_data_pack.html` Activity A, and the teacher key |
+| VIC-30 | Rates by sex | Male **1.23**, female **0.25** per 100,000 (about 4.9 to 1) | LSV 2025–26, p.8 | student workbooks, teacher guide, quiz bank Q4, interactive quiz, glossary |
+| VIC-31 | Season | Summer **37% (19 deaths), still the deadliest season**; spring 27% (14), the highest *spring* toll in 22 years | LSV 2025–26 | poster 3, scenario card D1 |
+| VIC-32 | Alcohol and/or illegal drugs | **31%** of deaths aged 15+ since 2016–17; 42% inland, 25% home, 19% coastal | LSV 2025–26, p.28 | Year 9–10 workbook, quiz bank, glossary, deck slide 19 |
+
+> **LSV revises earlier years as coroners close cases.** Older editions gave 54 for 2023–24 and 59 for 2022–23; the 2025–26 report gives 53 and 52. Never mix editions in one table. Take the whole series from the newest report.
+
+> **The male increase is stated two ways** in the 2025–26 report: +20% (p.6) and +23% (p.8). The suite quotes the count and share (43 of 52, 83%), not the change.
 
 ## 1b. New in the 2025–26 report — figures the suite did not previously carry
 
@@ -239,6 +248,17 @@ must never be set beside the LSV total without saying so.
 | "32% born overseas, from 53% of cases" | Correct for NDR 2025 but superseded | NAT-03 |
 | **"Zero drowning deaths in public pools — the first time since 2019–20"** | **Correct for 2024–25 but now false.** The 2025–26 report records aquatic-facility deaths against a decade average of 1. The claim appeared in 19 files and was taught as a notable fact; it must not be reinstated when a future year happens to record zero again, because a single-year zero in a small category is not a trend | VIC-08 |
 | "15–24-year-olds are over-represented (+21%)" | Correct for 2024–25; in 2025–26 the same cohort fell **36% below** the decade average on fewer than five deaths. Single-year rates for this cohort swing wildly | VIC-06, taught as volatility |
+
+| The Data Pack's five-year table "46, 42, 47, 50, 54" | Did not match any published LSV series. Found 29 December 2026 | VIC-29 |
+| Male rate 1.11, female rate 0.40 "(LSV 2025–26)" | Previous edition's rates under the new edition's label | VIC-30 |
+| "Males are 4× more likely to drown" | The 2025–26 rates give about 4.9 | VIC-30 |
+| "More people drown in inland waterways than any other location in Australia" | In 2025/26 the coast had 151 deaths and inland 90 | "Over 20 years, rivers and creeks have been the leading single location" (26% v 18% for beaches), RLSSA, July 2025 |
+| "Spring was the deadliest in 22 years" | A misreading. Spring had its highest *spring* toll; summer is still the deadliest season | VIC-31 |
+| "0.8 per 100,000, high-income average (WHO)" | No source found | WHO global rate, 3.8 per 100,000 |
+| "Most Victorian drowning victims could swim" | LSV publishes no figure for this | "Many people who drown can swim" |
+| "Most bystanders who go in also drown" | No source found | "Untrained bystanders can become the next victim" |
+| "58% of fishing-related deaths" | Superseded | 60% (VIC-12) |
+| "20–30% of adult drowning deaths involve alcohol" | Unsourced range | VIC-32 |
 
 One further correction, made in September 2026: a Year 9–10 extension task asked students to calculate how many Victorian lives "would be SAVED if Victoria's rate dropped to match the national average". Victoria's rate is *below* the national rate, so the task was logically incoherent. It now asks students to compute the expected deaths at the national rate, compare with the 52 actually recorded, and interpret the direction of the difference.
 
@@ -549,7 +569,7 @@ assert round(MALES / TOTAL * 100) == PUBLISHED, 'male share does not reconcile'
 bad = 0
 for f_ in html:
     src = open(f_, encoding='utf-8').read()
-    for m in re.finditer(r'[^<>]{0,60}(\d{1,3}) of (\d{1,3})[^<>]{0,30}', src):
+    for m in re.finditer(r'[^<>]{0,60}(?<!\d)(\d{1,3}) of (\d{1,3})[^<>]{0,30}', src):
         if not re.search(r'male|men\b|gender', m.group(0), re.I):
             continue
         num, den = int(m.group(1)), int(m.group(2))
@@ -563,13 +583,82 @@ for f_ in html:
 print('stale demographic shares:', bad)
 ```
 
+### Read it, do not only search it (29 December 2026)
+
+Every earlier clean result came from searching for known wrong text. A search finds
+only what it is told to look for. A full read of every page found about 40 kinds of
+error that no check had flagged, including the core student workbook still headed
+"2023–24 Data". **Once a year, after the figures move, read every page and both decks
+from start to finish.** Then check these relationships, which no figure search covers:
+
+- Each question number in the teacher guides exists in the workbook, asks the same thing, and has a matching answer.
+- The unit overview, both student outlines, both teacher guides and both decks list the same lessons in the same order with the same codes.
+- Every lesson's phase times add to 50.
+- Quiz header counts (total, type, difficulty) match the questions.
+- The PRINT, simplified and scaffolded workbooks carry the same facts as the main one.
+- Speaker notes in the `.pptx` files. They are not in the PDFs, so they are easy to miss.
+
+### Beach flags
+
+A red flag means **no swimming: the beach is closed**. Never "experienced swimmers only".
+BeachSafe's Australian set is red and yellow, red, yellow, red and white quartered
+(evacuate), and black and white quartered. The orange windsock, purple flag and yellow
+flag with a black ball are from the International Life Saving Federation set.
+Source: beachsafe.org.au/surf-safety/flags-and-signs, checked 29 December 2026.
+
+### Curriculum codes: what goes where
+
+| Content | Years 7–8 | Years 9–10 |
+|---|---|---|
+| DRS ABCD, CPR, first aid, calling 000, resisting pressure | VC2HP8P08 | VC2HP10P08 |
+| Judging data, sources and media messages | VC2HP8P09 | VC2HP10P09 |
+| Planning and critiquing strategies, campaigns, community projects | VC2HP8P10 | VC2HP10P10 |
+| Pool sessions | VC2HP8M01 | VC2HP10M01 |
+| Social determinants, adolescent risk-taking (weakest fit) | not used | VC2HP10P02 |
+
+The December 2026 read found Version 1.0 wording under Version 2.0 codes, bare 1.0
+numbers ("126", "144"), and duplicate rows where two old codes had become one.
+
+```python
+# ---- 9. claims and leftovers found by the full read -----------------------
+READ = {
+  'red flag softened': r'(?:very )?experienced swimmers? only|extreme caution',
+  'bare v1.0 numbers': r'VC2HP\d+P\d\d ?/ ?1[2-4]\d\b|P08, 126',
+  'v1.0 movement wording': r'Refine and perform specialised movement skills in aquatic',
+  'superseded sex rates': r'1\.11 per 100,000|rate of 0\.40',
+  'inland overclaim': r'more people drown in inland waterways than any',
+  'bystander overclaim': r'(?:also drown|drown themselves|drowning themselves)',
+  'could-swim overclaim': r'(?:[Mm]ost|vast majority of) (?:Victorian )?(?:adult )?drowning victims could swim',
+  'doubled word': r'\bthe the\b',
+}
+for label, pat in READ.items():
+    hits = [f for f in html if re.search(pat, re.sub(r'<[^>]+>', '', open(f, encoding='utf-8').read()))]
+    print(label, len(hits), hits)
+# Expected hits: 'red flag softened' in the index changelog, the teacher answer key
+# (which tells teachers not to accept it) and two wrong options in the quizzes.
+
+# ---- 10. lesson phases add to 50 ------------------------------------------
+t = open('swim_safety_teacher_workbook.html', encoding='utf-8').read()
+for part in re.split(r'(?=<div class="lesson-num">L\d</div>)', t)[1:]:
+    mins = [int(x) for x in re.findall(r'phase-time">(\d+) min', part)]
+    print(part[24:26], sum(mins))
+
+# ---- 11. speaker notes ----------------------------------------------------
+for deck in glob.glob('*.pptx'):
+    with _zf.ZipFile(deck) as z:
+        for n in z.namelist():
+            if 'notesSlides/notesSlide' in n and n.endswith('.xml') and '_rels' not in n:
+                if re.search(r'of 54|those 54|2023|2024', z.read(n).decode('utf8')):
+                    print('  STALE NOTE', deck, n)
+```
+
 ## 6. Two claims to keep out
 
 Both were corrected in September 2026. If either reappears, it is wrong.
 
-**"Highest in over a decade."** Applied to the 2023–24 total of 54. Victoria recorded 64 in 2020–21 and 59 in 2022–23. Use variance against the ten-year average instead — it is accurate and does not go stale in the same way.
+**"Highest in over a decade."** Applied to the 2023–24 total (published as 54, since revised to 53). Victoria recorded 64 in 2020–21. Use variance against the ten-year average instead — it is accurate and does not go stale in the same way.
 
-**"All deaths occurred at unpatrolled locations."** Used across the suite as the argument for swimming between the flags. It does not hold: in 2024–25, 25% of deaths were in home environments — pools, bathtubs, dams — which no patrol reaches. The defensible version is that Victoria recorded zero public-pool drowning deaths, the first time since 2019–20.
+**"All deaths occurred at unpatrolled locations."** Used across the suite as the argument for swimming between the flags. It does not hold: in 2024–25, 25% of deaths were in home environments — pools, bathtubs, dams — which no patrol reaches. The defensible version is that trained people at a patrolled place can respond in seconds, but 35% of 2025–26 deaths were in home and other settings, which no patrol reaches.
 
 ---
 
@@ -635,3 +724,15 @@ HTML stem**, because they have no HTML source and their names do not match
 their decks. See the mapping table in section 4. Re-export both by hand after
 any deck edit and confirm page count still equals slide count.
 
+### PDF export settings that differ from the default (A4 portrait, 100%)
+
+| File | Setting | Why |
+|---|---|---|
+| `swim_safety_poster_pack.pdf` | A3 portrait, 120% | One poster per page; the A4 export split posters across pages |
+| `water_safety_assessment_gradebook.pdf` | A4 landscape | The class tracker lost its campaign and grade columns in portrait |
+| `advanced_water_safety_year910_rubric.pdf` | A4 landscape | Seven-criterion table |
+| `swim_safety_student_workbook_PRINT.pdf` | A4 portrait, 85% | Keeps the class-set print run short |
+
+After any rebuild, look at the pages. A table clipped at the right edge, or a
+flag that prints blank, does not show up in any text search. Then check that the
+page counts quoted on the `index.html` cards still match the PDFs.

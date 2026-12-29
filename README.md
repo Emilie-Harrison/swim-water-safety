@@ -28,7 +28,7 @@ Life Saving Victoria makes no intellectual property claim over this suite. Its r
 
 If you adapt these resources, retain those citations:
 
-> Life Saving Victoria. (2025). *Victorian Drowning Report 2024–25*. Life Saving Victoria: Melbourne.
+> Life Saving Victoria. (2026). *Victorian Drowning Report 2025–26*. Life Saving Victoria: Melbourne.
 > Royal Life Saving Australia (2026). *National Drowning Report 2026*. RLSSA: Sydney.
 > Surf Life Saving Australia (2026). *Summer Coastal Drowning Report 2025/26*. SLSA: Sydney.
 
