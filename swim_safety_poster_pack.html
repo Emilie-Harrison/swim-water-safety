@@ -550,6 +550,7 @@
 }
 </script>
 <style>/* flag drawn as one background so print cannot blank it */.flag-bw,.colour-keep .flag-bw,.flag-icon.bw-check{background:conic-gradient(#fff 0 25%,#111 0 50%,#fff 0 75%,#111 0)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.flag-bw>div,.bw-check>div{background:transparent!important}.answer-line,.ans-line,.flag-name,.flag-write,.flag-analysis,.colour-keep .flag-name{overflow:hidden}</style>
+<style>/* red and white quartered: evacuate */.flag-rw{background:conic-gradient(#fff 0 25%,#e63030 0 50%,#fff 0 75%,#e63030 0)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}</style>
 </head>
 <body>
   <!-- Skip navigation — WCAG 2.4.1 -->
@@ -679,10 +680,10 @@
       </div>
     </div>
     <div class="flag-card">
-      <div class="flag-icon yellow-ball"><div class="black-ball"></div></div>
+      <div class="flag-icon" style="background:#ffd600;"></div>
       <div class="flag-text">
-        <h3>🟡⚫ Yellow + Black Ball</h3>
-        <p><strong>No surfboards or non-powered watercraft.</strong> Swimming only in this zone — boards and bodyboards prohibited.</p>
+        <h3>🟡 Yellow Flag</h3>
+        <p><strong>Caution.</strong> There may be hazards in the water. Take extra care, and ask a lifeguard before you go in.</p>
       </div>
     </div>
     <div class="flag-card">
@@ -693,13 +694,12 @@
       </div>
     </div>
     <div class="flag-card">
-      <div class="flag-icon" style="background:linear-gradient(135deg,#9b59b6,#8e44ad);display:flex;align-items:center;justify-content:center;font-size:1.5rem;">🪼</div>
+      <div class="flag-icon flag-rw"></div>
       <div class="flag-text">
-        <h3>🟣 Purple Flag</h3>
-        <p><strong>Dangerous marine life.</strong> Jellyfish, stingrays or similar have been spotted. Stay out of the water and ask a lifeguard.</p>
+        <h3>🔴⬜ Red &amp; White Quartered</h3>
+        <p><strong>EMERGENCY — get out now.</strong> Leave the water straight away and follow the lifeguards’ directions.</p>
       </div>
     </div>
-    <p style="grid-column:1/-1;max-width:none;width:100%;margin:12px 0 0;font-size:0.95rem;font-weight:600;"><strong>Two more on BeachSafe’s Australian list:</strong> 🟡 Yellow flag = caution, hazards in the water. 🔴⬜ Red &amp; white quartered flag = EMERGENCY, get out of the water now.</p>
   </div>
 
   <div class="rip-tip">

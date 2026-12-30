@@ -722,6 +722,7 @@
 }
 </script>
 <style>/* flag drawn as one background so print cannot blank it */.flag-bw,.colour-keep .flag-bw,.flag-icon.bw-check{background:conic-gradient(#fff 0 25%,#111 0 50%,#fff 0 75%,#111 0)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.flag-bw>div,.bw-check>div{background:transparent!important}.answer-line,.ans-line,.flag-name,.flag-write,.flag-analysis,.colour-keep .flag-name{overflow:hidden}</style>
+<style>/* red and white quartered: evacuate */.flag-rw{background:conic-gradient(#fff 0 25%,#e63030 0 50%,#fff 0 75%,#e63030 0)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}</style>
 </head>
 <body>
   <!-- Skip navigation — WCAG 2.4.1 -->
@@ -890,10 +891,9 @@
       <li><strong>Red &amp; Yellow flags</strong> = patrolled swimming area — ALWAYS swim here</li>
       <li><strong>Single red flag</strong> = NO SWIMMING. The beach is closed — do not enter the water</li>
       <li><strong>Black &amp; white quartered</strong> = surfers/watercraft zone — not for swimmers</li>
-      <li><strong>Yellow + black ball</strong> = swimming only — no surfboards allowed</li>
+      <li><strong>Yellow flag</strong> = caution, there may be hazards in the water</li>
       <li><strong>Orange windsock</strong> = offshore winds — no inflatables</li>
-      <li><strong>Purple flag</strong> = dangerous marine life present</li>
-      <li><strong>Also on BeachSafe’s Australian list:</strong> yellow flag = caution, hazards in the water · red &amp; white quartered flag = emergency, get out of the water now</li>
+      <li><strong>Red &amp; white quartered</strong> = EMERGENCY. Get out of the water now</li>
       <li>Lifeguards are trained professionals — always follow their instructions</li>
       <li>BeachSafe app shows patrolled beaches near you: beachsafe.org.au</li>
     </ul>
@@ -931,11 +931,9 @@
             <div class="flag-name">Flag 3: ____________________</div>
             <div class="flag-write">Meaning: ___________________<br>___________________________</div>
           </div>
-          <!-- Flag 4: Yellow + black ball -->
+          <!-- Flag 4: Yellow -->
           <div class="flag-diag-card">
-            <div class="flag-diag-visual" style="background:#ffd600;position:relative;height:68px;">
-              <div style="width:24px;height:24px;background:#111;border-radius:50%;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);"></div>
-            </div>
+            <div class="flag-diag-visual" style="background:#ffd600;position:relative;height:68px;"></div>
             <div class="flag-name">Flag 4: ____________________</div>
             <div class="flag-write">Meaning: ___________________<br>___________________________</div>
           </div>
@@ -947,9 +945,9 @@
             <div class="flag-name">Flag 5: ____________________</div>
             <div class="flag-write">Meaning: ___________________<br>___________________________</div>
           </div>
-          <!-- Flag 6: Purple -->
+          <!-- Flag 6: Red and white quartered -->
           <div class="flag-diag-card">
-            <div class="flag-diag-visual" style="background:#9b59b6;height:68px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;">🪼</div>
+            <div class="flag-diag-visual flag-rw" style="height:68px;"></div>
             <div class="flag-name">Flag 6: ____________________</div>
             <div class="flag-write">Meaning: ___________________<br>___________________________</div>
           </div>

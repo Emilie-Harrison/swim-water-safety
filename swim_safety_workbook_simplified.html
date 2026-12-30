@@ -231,6 +231,7 @@
 }
 </script>
 <style>/* flag drawn as one background so print cannot blank it */.flag-bw,.colour-keep .flag-bw,.flag-icon.bw-check{background:conic-gradient(#fff 0 25%,#111 0 50%,#fff 0 75%,#111 0)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.flag-bw>div,.bw-check>div{background:transparent!important}.answer-line,.ans-line,.flag-name,.flag-write,.flag-analysis,.colour-keep .flag-name{overflow:hidden}</style>
+<style>/* red and white quartered: evacuate */.flag-rw{background:conic-gradient(#fff 0 25%,#e63030 0 50%,#fff 0 75%,#e63030 0)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}</style>
 </head>
 <body>
   <!-- Skip navigation — WCAG 2.4.1 -->
@@ -383,10 +384,9 @@
     <div class="fact-item"><span class="fact-icon">🔴🟡</span><div class="fact-text"><strong>Red and Yellow flags</strong> = ALWAYS swim here. A lifeguard is watching you.</div></div>
     <div class="fact-item"><span class="fact-icon">🔴</span><div class="fact-text"><strong>Single red flag</strong> = NO SWIMMING. The beach is closed. Do not go in the water.</div></div>
     <div class="fact-item"><span class="fact-icon">⬛⬜</span><div class="fact-text"><strong>Black and white squares</strong> = For surfboards only. Swimmers must stay out.</div></div>
-    <div class="fact-item"><span class="fact-icon">🟡⚫</span><div class="fact-text"><strong>Yellow with black ball</strong> = Swimmers only. No surfboards.</div></div>
+    <div class="fact-item"><span class="fact-icon">🟡</span><div class="fact-text"><strong>Yellow flag</strong> = Be careful. There may be danger in the water.</div></div>
     <div class="fact-item"><span class="fact-icon">🟠</span><div class="fact-text"><strong>Orange windsock</strong> = Offshore winds. NO inflatable toys — they will blow out to sea.</div></div>
-    <div class="fact-item"><span class="fact-icon">🟣</span><div class="fact-text"><strong>Purple flag</strong> = Dangerous sea creatures (e.g. jellyfish). Stay out and ask a lifeguard.</div></div>
-    <div class="fact-item"><span class="fact-icon">🚩</span><div class="fact-text"><strong>Two more to know:</strong> Yellow flag = Be careful. Red and white squares = Get out of the water NOW.</div></div>
+    <div class="fact-item"><span class="fact-icon">🔴⬜</span><div class="fact-text"><strong>Red and white squares</strong> = EMERGENCY. Get out of the water NOW.</div></div>
   </div>
 
   <!-- COLOUR SECTION 2.1 -->
@@ -404,9 +404,9 @@
             <span class="word">Red &amp; Yellow</span>
             <span class="word">Single Red</span>
             <span class="word">Black &amp; White</span>
-            <span class="word">Yellow + Black Ball</span>
+            <span class="word">Yellow</span>
             <span class="word">Orange Windsock</span>
-            <span class="word">Purple</span>
+            <span class="word">Red &amp; White</span>
           </div>
         </div>
         <div class="flags-grid">
@@ -426,9 +426,9 @@
             <div class="flag-write">Swimmers: Yes / No (circle)</div>
           </div>
           <div class="flag-card">
-            <div class="flag-vis" style="background:#ffd600;position:relative;height:72px;"><div style="width:26px;height:26px;background:#111;border-radius:50%;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);"></div></div>
+            <div class="flag-vis" style="background:#ffd600;position:relative;height:72px;"></div>
             <div class="flag-label">Flag 4: _________________</div>
-            <div class="flag-write">Surfboards: Yes / No (circle)</div>
+            <div class="flag-write">It means: Be careful / Closed (circle)</div>
           </div>
           <div class="flag-card">
             <div class="flag-vis" style="background:#ff6b00;height:72px;display:flex;align-items:center;justify-content:center;font-size:2rem;">🟠</div>
@@ -436,9 +436,9 @@
             <div class="flag-write">Inflatables: Yes / No (circle)</div>
           </div>
           <div class="flag-card">
-            <div class="flag-vis" style="background:#9b59b6;height:72px;display:flex;align-items:center;justify-content:center;font-size:2rem;">🪼</div>
+            <div class="flag-vis flag-rw" style="height:72px;"></div>
             <div class="flag-label">Flag 6: _________________</div>
-            <div class="flag-write">Warning about: ________</div>
+            <div class="flag-write">I stay in the water: Yes / No (circle)</div>
           </div>
         </div>
       </div>

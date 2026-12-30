@@ -602,8 +602,9 @@ from start to finish.** Then check these relationships, which no figure search c
 
 A red flag means **no swimming: the beach is closed**. Never "experienced swimmers only".
 BeachSafe's Australian set is red and yellow, red, yellow, red and white quartered
-(evacuate), and black and white quartered. The orange windsock, purple flag and yellow
-flag with a black ball are from the International Life Saving Federation set.
+(evacuate), and black and white quartered. Activity 2.1 teaches those five plus the
+orange windsock, which is from the International Life Saving Federation set. The yellow
+flag with a black ball and the purple flag were removed on 30 December 2026.
 Source: beachsafe.org.au/surf-safety/flags-and-signs, checked 29 December 2026.
 
 ### Curriculum codes: what goes where
@@ -614,7 +615,18 @@ Source: beachsafe.org.au/surf-safety/flags-and-signs, checked 29 December 2026.
 | Judging data, sources and media messages | VC2HP8P09 | VC2HP10P09 |
 | Planning and critiquing strategies, campaigns, community projects | VC2HP8P10 | VC2HP10P10 |
 | Pool sessions | VC2HP8M01 | VC2HP10M01 |
-| Social determinants, adolescent risk-taking (weakest fit) | not used | VC2HP10P02 |
+| Social determinants, adolescent risk-taking | not used | VC2HP10P09 (analysis), VC2HP10P10 (action) |
+
+VC2HP10P02 (managing changes and transitions) was removed from this suite on 30 December
+2026 because nothing in the unit teaches it. Do not add it back. It stays in two reference
+files that are not claims about this unit: the Victorian–Australian comparison, which lists
+all 40 descriptions, and the Secondary Resource Directory (mental health; alcohol and other drugs).
+The suite now addresses **9 of 40** descriptions.
+
+### Retired term
+
+Do not use "secondary drowning". Write "delayed symptoms after submersion". The safety
+message stays: seek medical review after any submersion, even if the person seems fine.
 
 The December 2026 read found Version 1.0 wording under Version 2.0 codes, bare 1.0
 numbers ("126", "144"), and duplicate rows where two old codes had become one.
@@ -622,6 +634,9 @@ numbers ("126", "144"), and duplicate rows where two old codes had become one.
 ```python
 # ---- 9. claims and leftovers found by the full read -----------------------
 READ = {
+  'retired term': r'(?i)secondary[- ]drown',
+  'removed code': r'VC2HP10P02',
+  'removed flags': r'(?i)black ball|purple flag',
   'red flag softened': r'(?:very )?experienced swimmers? only|extreme caution',
   'bare v1.0 numbers': r'VC2HP\d+P\d\d ?/ ?1[2-4]\d\b|P08, 126',
   'v1.0 movement wording': r'Refine and perform specialised movement skills in aquatic',
